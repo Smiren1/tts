@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12251d">
+  <meta name="description" content="藤藤蛇大人，陪伴宝可梦冒险的 Chrome 扩展。了解功能、查看更新并下载测试版。">
+  <title>藤藤蛇大人 · 冒险助手</title>
+  <link rel="icon" href="assets/snivy-theme.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C9 4 4 8 4 15a5 5 0 0 0 5 5c7 0 11-6 11-16Z"/><path d="M3 22c3-7 7-11 13-14"/></symbol>
+    <symbol id="i-cave" viewBox="0 0 24 24"><path d="m3 20 4-11 5-6 5 6 4 11H3Z"/><path d="m8 20 4-9 4 9"/></symbol>
+    <symbol id="i-egg" viewBox="0 0 24 24"><path d="M19 15a7 7 0 0 1-14 0C5 10 9 3 12 3s7 7 7 12Z"/><path d="m6 13 3 2 3-3 3 3 3-2"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-candy" viewBox="0 0 24 24"><path d="m7 7 10 10M5 9 2 5l5 1 2-4 2 4m4 14 2 2 2-4 3 1-2-5"/><rect x="7" y="6" width="10" height="12" rx="4" transform="rotate(-45 12 12)"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20h17M6 17v-5m6 5V7m6 10V3"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5L12 2Z"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 5v8l9 5 9-5V8m-9 5v8"/></symbol>
+    <symbol id="i-window" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M7 6.5h.1m3 0h.1"/></symbol>
+  </svg>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="藤藤蛇大人，返回首页">
+        <img src="assets/snivy-theme.png" alt="" width="42" height="42">
+        <span>藤藤蛇大人</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#features">功能介绍</a>
+        <a href="#install">安装指南</a>
+        <a href="#updates">更新日志</a>
+        <a class="nav-download" href="#download">获取插件 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="home">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> POKÉMON ADVENTURE TOOLKIT</div>
+        <h1 id="hero-title">藤藤蛇大人<span>冒险助手</span></h1>
+        <p class="lead">把繁杂的游戏数据整理在一起。查看预测、规划队伍，陪你从培育屋走到地下洞窟。</p>
+        <div class="hero-actions" id="download">
+          <a class="button primary" href="downloads/tengtengshe-v1.9.14.zip" download>
+            <svg class="icon"><use href="#i-download"/></svg> 下载 v1.9.14
+          </a>
+          <a class="button secondary" href="#install">查看安装指南 <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+        <p class="release-label"><span class="badge">测试版</span> Chrome 扩展 · ZIP 安装包</p>
+      </div>
+      <div class="hero-art" aria-label="双藤藤蛇与藤蔓主题插画">
+        <div class="art-grid"></div>
+        <div class="art-ring ring-one"></div><div class="art-ring ring-two"></div>
+        <span class="art-star star-one" aria-hidden="true">✦</span><span class="art-star star-two" aria-hidden="true">✧</span>
+        <img src="assets/snivy-theme.png" alt="绿色与青色藤藤蛇环绕藤蔓的插画" width="512" height="512">
+        <div class="art-caption"><span class="live-dot"></span> SNIVY THEME</div>
+      </div>
+    </section>
+    <section class="section shell" id="features" aria-labelledby="features-title">
+      <div class="section-heading">
+        <div><p class="kicker">FEATURES</p><h2 id="features-title">冒险工具箱</h2></div>
+        <p>从日常规划到战斗预测，按需打开各个工具。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature"><div class="feature-icon"><svg class="icon"><use href="#i-cave"/></svg></div><h3>地下洞窟</h3><p>查看派遣规划、主题属性、队伍预估与地下实录。</p></article>
+        <article class="feature"><div class="feature-icon"><svg class="icon"><use href="#i-egg"/></svg></div><h3>培育屋</h3><p>查看蛋序列预测、亲代提示与培育信息。</p></article>
+        <article class="feature"><div class="feature-icon"><svg class="icon"><use href="#i-target"/></svg></div><h3>捕捉预测</h3><p>查看首领捕捉 K 值及分类预测，辅助判断捕获窗口。</p></article>
+        <article class="feature"><div class="feature-icon"><svg class="icon"><use href="#i-candy"/></svg></div><h3>糖果工厂</h3><p>模拟队伍表现，结合目标倒推查看预计到达层数。</p></article>
+        <article class="feature"><div class="feature-icon"><svg class="icon"><use href="#i-chart"/></svg></div><h3>目标倒推</h3><p>直接模拟当前阵容，比较假设候选带来的变化。</p></article>
+        <article class="feature"><div class="feature-icon"><svg class="icon"><use href="#i-spark"/></svg></div><h3>日常辅助</h3><p>集中查看天气、团战、好友送礼等日常信息。</p></article>
+      </div>
+    </section>
+    <section class="section shell split" id="install" aria-labelledby="install-title">
+      <div class="install-panel">
+        <p class="kicker">GET STARTED</p><h2 id="install-title">安装指南</h2>
+        <ol class="steps">
+          <li><span>01</span><div><h3>下载并解压</h3><p>下载 ZIP，解压到固定文件夹，确认里面有 manifest.json。</p></div></li>
+          <li><span>02</span><div><h3>打开扩展管理</h3><p>在 Chrome 地址栏输入 <code>chrome://extensions</code>，开启开发者模式。</p></div></li>
+          <li><span>03</span><div><h3>加载已解压的扩展程序</h3><p>选择刚才的解压文件夹，然后刷新游戏页面。更新时可将新版解压到原扩展目录，再点击扩展卡片上的重新加载。</p></div></li>
+        </ol>
+      </div>
+      <aside class="notice" id="updates" aria-labelledby="updates-title">
+        <p class="kicker">RELEASE NOTES</p><h2 id="updates-title">更新日志</h2>
+        <div class="release-top"><strong>v1.9.14</strong><span class="badge">测试版</span></div>
+        <ul><li>修复路闪队列配置缺失时的判等。</li><li>核对实际编队槽位，避免误清理待恢复记录。</li><li>保留旧记录，信息不足时提示用户处理。</li></ul>
+        <p class="known"><b>测试说明</b> 已完成脚本和回归检查，尚需游戏内实测。</p>
+        <details class="release-history"><summary>查看历史版本</summary>
+          <p>v1.9.10 · 异色过 K 目标切换与进度提示</p>
+          <p>该版本存在地下洞窟初始化问题。建议使用上方新版测试包。</p>
+        </details>
+      </aside>
+    </section>
+  </main>
+  <footer class="shell footer"><a class="brand" href="#home"><svg class="icon"><use href="#i-leaf"/></svg> 藤藤蛇大人</a><span>玩家制作的非官方辅助扩展</span><a href="https://github.com/Smiren1/tts">项目仓库 ↗</a><a href="#home">返回顶部 ↑</a></footer>
+</body>
+</html>
