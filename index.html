@@ -45,8 +45,8 @@
         <h1 id="hero-title">藤藤蛇大人<span>冒险助手</span></h1>
         <p class="lead">把繁杂的游戏数据整理在一起。查看预测、规划队伍，陪你从培育屋走到地下洞窟。</p>
         <div class="hero-actions" id="download">
-          <a class="button primary" href="downloads/tengtengshe-v1.9.14.zip" download>
-            <svg class="icon"><use href="#i-download"/></svg> 下载 v1.9.14
+          <a class="button primary" href="downloads/tengtengshe-v1.9.17.zip" download>
+            <svg class="icon"><use href="#i-download"/></svg> 下载 v1.9.17
           </a>
           <a class="button secondary" href="#install">查看安装指南 <svg class="icon"><use href="#i-arrow"/></svg></a>
         </div>
@@ -150,10 +150,13 @@
       </div>
       <aside class="notice" id="updates" aria-labelledby="updates-title">
         <p class="kicker">RELEASE NOTES</p><h2 id="updates-title">更新日志</h2>
-        <div class="release-top"><strong>v1.9.14</strong><span class="badge">测试版</span></div>
-        <ul><li>修复路闪队列配置缺失时的判等。</li><li>核对实际编队槽位，避免误清理待恢复记录。</li><li>保留旧记录，信息不足时提示用户处理。</li></ul>
-        <p class="known"><b>测试说明</b> 已完成脚本和回归检查，尚需游戏内实测。</p>
+        <div class="release-top"><strong>v1.9.17</strong><span class="badge">测试版</span></div>
+        <ul><li>修复糖果工厂模拟结果生成时的调用栈溢出。</li><li>修复矿洞 K 值一直等待的问题，增加宝石池同步重试。</li><li>修复地下洞窟倒计时和糖果工厂变量未定义的问题。</li></ul>
+        <p class="known"><b>测试说明</b> 已完成本地模拟和页面渲染测试，实际游戏内效果仍需验证。</p>
         <details class="release-history"><summary>查看历史版本</summary>
+          <p>v1.9.16 · 修复晶洞预测等待与宝石池同步。</p>
+          <p>v1.9.15 · 修复地下洞窟倒计时与糖果工厂变量。</p>
+          <p>v1.9.14 · 修复路闪队列配置与实际槽位核对。</p>
           <p>v1.9.10 · 异色过 K 目标切换与进度提示</p>
           <p>该版本存在地下洞窟初始化问题。建议使用上方新版测试包。</p>
         </details>
