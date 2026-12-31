@@ -1,5 +1,5 @@
 (() => {
-  const links = [...document.querySelectorAll('nav a[href^="#"]')];
+  const links = [...document.querySelectorAll('.site-header nav a[href^="#"]')];
   const sections = links.map(link => document.querySelector(link.getAttribute('href')));
   function updateNavigation() {
     let current = -1;

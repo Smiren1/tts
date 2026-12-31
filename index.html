@@ -63,16 +63,81 @@
     <section class="section shell" id="features" aria-labelledby="features-title">
       <div class="section-heading">
         <div><p class="kicker">FEATURES</p><h2 id="features-title">冒险工具箱</h2></div>
-        <p>从日常规划到战斗预测，按需打开各个工具。</p>
+        <p>按用途浏览工具与游戏页增强，了解每项功能。</p>
       </div>
-      <div class="feature-grid">
-        <article class="feature"><div class="feature-icon"><svg class="icon"><use href="#i-cave"/></svg></div><h3>地下洞窟</h3><p>查看派遣规划、主题属性、队伍预估与地下实录。</p></article>
-        <article class="feature"><div class="feature-icon"><svg class="icon"><use href="#i-egg"/></svg></div><h3>培育屋</h3><p>查看蛋序列预测、亲代提示与培育信息。</p></article>
-        <article class="feature"><div class="feature-icon"><svg class="icon"><use href="#i-target"/></svg></div><h3>捕捉预测</h3><p>查看首领捕捉 K 值及分类预测，辅助判断捕获窗口。</p></article>
-        <article class="feature"><div class="feature-icon"><svg class="icon"><use href="#i-candy"/></svg></div><h3>糖果工厂</h3><p>模拟队伍表现，结合目标倒推查看预计到达层数。</p></article>
-        <article class="feature"><div class="feature-icon"><svg class="icon"><use href="#i-chart"/></svg></div><h3>目标倒推</h3><p>直接模拟当前阵容，比较假设候选带来的变化。</p></article>
-        <article class="feature"><div class="feature-icon"><svg class="icon"><use href="#i-spark"/></svg></div><h3>日常辅助</h3><p>集中查看天气、团战、好友送礼等日常信息。</p></article>
-      </div>
+      <nav class="feature-nav" aria-label="功能分类">
+        <a href="#daily-tools">日常工具</a>
+        <a href="#growth-tools">养成</a>
+        <a href="#helper-tools">懒人集成</a>
+        <a href="#hunt-tools">刷图捉宠</a>
+        <a href="#page-tools">页面与提醒</a>
+      </nav>
+      <section class="feature-group" id="daily-tools" aria-labelledby="daily-tools-title">
+        <div class="group-heading"><span class="group-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span><h3 id="daily-tools-title">日常工具</h3><span class="group-count">15 项</span></div>
+        <div class="feature-grid">
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-cave"/></svg></div><h4>地下通道</h4><p>查看地下探险相关预测、队伍表现和资源信息。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-cave"/></svg></div><h4>地下洞窟</h4><p>查看派遣规划、主题属性、队伍预估与地下实录。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></div><h4>游戏城</h4><p>查看老虎机、弹珠台相关预测与统计。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></div><h4>对战塔</h4><p>模拟对战塔队伍表现，辅助选择挑战阵容。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></div><h4>预测总览</h4><p>集中查看已有预测与近期值得关注的游戏信息。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></div><h4>离线预测</h4><p>根据本地记录推演离线进度，查看预计结果。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></div><h4>宝可方块</h4><p>查看方块库存、单只规划、口味推荐与潜力扫描。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-candy"/></svg></div><h4>糖果工厂模拟</h4><p>模拟阵容能到达的层数，比较挑战表现。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></div><h4>方块首领模拟</h4><p>模拟方块首领战，比较候选队伍。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></div><h4>今日团战</h4><p>查看今日团战及相关队伍模拟信息。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></div><h4>威力排行</h4><p>查看宝可梦的本系威力和综合排名。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></div><h4>精英模拟</h4><p>模拟精英挑战，查看阵容表现与胜率。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></div><h4>目标倒推</h4><p>直接模拟当前阵容，比较假设候选对目标层数的影响。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></div><h4>行动时间线</h4><p>汇总可推算的待办时间，按时间查看和设置提醒。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-egg"/></svg></div><h4>好友送礼</h4><p>查看好友送礼状态、已收到和预计到达的礼物。</p></article>
+        </div>
+      </section>
+      <section class="feature-group" id="growth-tools" aria-labelledby="growth-tools-title">
+        <div class="group-heading"><span class="group-icon"><svg class="icon" aria-hidden="true"><use href="#i-egg"/></svg></span><h3 id="growth-tools-title">养成</h3><span class="group-count">3 项</span></div>
+        <div class="feature-grid">
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-egg"/></svg></div><h4>培育屋</h4><p>查看蛋序列预测、闪光亲代提示、孵化与培育信息。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></div><h4>刺刺耳 K 值</h4><p>查看刺刺耳相关预测和对应的 K 值。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></div><h4>自动练级</h4><p>配置练级任务，查看培养进度。</p></article>
+        </div>
+      </section>
+      <section class="feature-group" id="helper-tools" aria-labelledby="helper-tools-title">
+        <div class="group-heading"><span class="group-icon"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg></span><h3 id="helper-tools-title">懒人集成</h3><span class="group-count">8 项</span></div>
+        <div class="feature-grid">
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg></div><h4>自动喂果</h4><p>按需设置树果，查看库存与效果状态。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></div><h4>收入与筛选</h4><p>显示金币和道具收益，使用游戏页快捷辅助选项。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-egg"/></svg></div><h4>自动伙伴</h4><p>伙伴满级后自动从仓库换上未满级伙伴。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></div><h4>每日一键</h4><p>汇总每日任务，按配置执行可用项目。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></div><h4>技能禁用</h4><p>管理招式禁用设置，保留需要的招式。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></div><h4>睡梦罗汉拳</h4><p>设置在线与离线周期，查看切换倒计时。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-window"/></svg></div><h4>统一诊断</h4><p>汇总模块状态和日志，生成便于反馈的诊断信息。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-window"/></svg></div><h4>快照与备份</h4><p>备份与恢复助手设置、队伍和筛选等配置。</p></article>
+        </div>
+      </section>
+      <section class="feature-group" id="hunt-tools" aria-labelledby="hunt-tools-title">
+        <div class="group-heading"><span class="group-icon"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></span><h3 id="hunt-tools-title">刷图捉宠</h3><span class="group-count">9 项</span></div>
+        <div class="feature-grid">
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></div><h4>自动抓闪</h4><p>设置目标队列、点位与异色过 K，查看任务恢复状态。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></div><h4>超级石</h4><p>查看超级进化石来源与条件，配置刷取目标。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></div><h4>图鉴捕捉</h4><p>按图鉴缺口设置捕捉任务。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></div><h4>闪光图鉴缺口</h4><p>查看尚未收集的闪光图鉴目标。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></div><h4>特殊捕捉</h4><p>配置洛托姆形态等特殊目标的收集。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></div><h4>传说追踪</h4><p>设置传说目标并查看追踪状态。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></div><h4>稀有道具</h4><p>选择稀有道具目标并查看刷取进度。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></div><h4>联盟刷钱</h4><p>配置联盟刷钱任务并查看运行状态。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-leaf"/></svg></div><h4>定点循环</h4><p>按选定点位配置循环任务。</p></article>
+        </div>
+      </section>
+      <section class="feature-group" id="page-tools" aria-labelledby="page-tools-title">
+        <div class="group-heading"><span class="group-icon"><svg class="icon" aria-hidden="true"><use href="#i-window"/></svg></span><h3 id="page-tools-title">页面与提醒</h3><span class="group-count">5 项</span></div>
+        <div class="feature-grid">
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></div><h4>草丛透视</h4><p>在冒险进度条预览野生精灵，按需开启或关闭。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></div><h4>冒险记录</h4><p>悬浮查看冒险获得的金币、经验、道具与新精灵。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></div><h4>可交换标记</h4><p>为已经可以交换的异色精灵添加醒目标记。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-window"/></svg></div><h4>游戏页快捷项</h4><p>提供野犬筛选和战斗页连战／自动切换等选项。</p></article>
+          <article class="feature"><div class="feature-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></div><h4>提醒与任务设置</h4><p>设置探险返回、孵化器满等提醒及自动任务偏好。</p></article>
+        </div>
+      </section>
+      <p class="feature-note">部分工具需要游戏页面加载对应数据。预测结果会随游戏版本和实际进度变化。</p>
     </section>
     <section class="section shell split" id="install" aria-labelledby="install-title">
       <div class="install-panel">
