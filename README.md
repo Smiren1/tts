@@ -1,29 +1,28 @@
-# 藤藤蛇大人官网
+# 藤藤蛇大人
 
-静态网站，双击 `index.html` 可本地预览。当前下载为 v1.9.14 测试版。
+PokeCatch 玩家制作的冒险辅助扩展，提供培育、预测、队伍模拟与日常工具。
 
-## 发布到 Smiren1/tts
+**[访问官网与下载](https://smiren1.github.io/tts/)**
 
-1. 打开 [tts 仓库](https://github.com/Smiren1/tts)。
-2. 将本目录内的文件和文件夹上传到仓库根目录，确保根目录直接包含 `index.html`、`styles.css`、`site.js`、`assets` 和 `downloads`。同时上传 `.nojekyll`。
-3. 打开 Settings → Pages，在 Build and deployment 的 Source 选择 Deploy from a branch。
-4. 选择 `main` 和 `/(root)`，保存并等待发布。
-5. 访问 [网站地址](https://smiren1.github.io/tts/)。
+当前测试版为 **v1.9.14**。
 
-参考 [GitHub Pages 官方指南](https://docs.github.com/en/pages/quickstart)。
+## 功能一览
 
-## 更新下载包
+- **日常工具**　地下通道、地下洞窟、游戏城、对战塔、预测总览、离线预测、宝可方块、糖果工厂模拟、方块首领模拟、今日团战、威力排行、精英模拟、目标倒推、行动时间线、好友送礼。
+- **养成**　培育屋、蛋序列预测、刺刺耳 K 值、自动练级。
+- **懒人集成**　自动喂果、收入与筛选、自动伙伴、每日一键、技能禁用、睡梦罗汉拳、统一诊断、快照与备份。
+- **刷图捉宠**　自动抓闪、超级石、图鉴捕捉、闪光图鉴缺口、特殊捕捉、传说追踪、稀有道具、联盟刷钱、定点循环。
+- **页面与提醒**　草丛透视、冒险记录、可交换标记及任务提醒。
 
-1. 将新版本 ZIP 放入 `downloads`，使用版本号命名。
-2. 修改 `index.html` 中下载按钮的链接和版本号。
-3. 更新页面中的版本说明和测试状态。保留旧版本时注明已知问题。
-4. 本地打开页面，检查下载链接和移动端布局，再上传修改的文件。
+## 安装
 
-## 文件
+1. 从官网下载安装包并解压到固定文件夹。
+2. 在 Chrome 地址栏输入 `chrome://extensions`，开启开发者模式。
+3. 点击「加载已解压的扩展程序」，选择包含 `manifest.json` 的文件夹。
+4. 刷新 PokeCatch 游戏页面，打开藤藤蛇助手。
 
-- `index.html` 页面内容和下载链接
-- `styles.css` 绿色主题与响应式布局
-- `site.js` 导航位置提示
-- `assets/snivy-theme.png` 双藤藤蛇透明插画
-- `downloads/tengtengshe-v1.9.14.zip` 当前测试包
-- `downloads/tengtengshe-v1.9.10.zip` 旧测试包，地下洞窟存在已知初始化问题
+## 反馈
+
+遇到问题或有功能建议，欢迎在 [Issues](https://github.com/Smiren1/tts/issues) 留言。
+
+藤藤蛇大人为玩家制作的非官方辅助扩展。预测结果可能随游戏版本和实际进度变化。
