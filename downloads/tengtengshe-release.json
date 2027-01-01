@@ -1,6 +1,6 @@
 {
-  "version": "1.9.60",
-  "extensionVersion": "1.9.60",
-  "summary": "修正特殊形态组队互斥，增加未来路闪预测及今日团闪本地垫刀监控。",
+  "version": "1.9.61",
+  "extensionVersion": "1.9.61",
+  "summary": "优化更新弹窗，进入游戏后检查版本，页面可见时每 15 分钟检查一次。",
   "script": "tengtengshe.user.js"
 }
