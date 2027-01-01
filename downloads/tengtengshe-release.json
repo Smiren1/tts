@@ -1,6 +1,6 @@
 {
-  "version": "1.9.68.1",
-  "extensionVersion": "1.9.68.1",
-  "summary": "修复异色概率图鉴形态判定，增加自检逐项对比和诊断记录。",
+  "version": "1.9.69",
+  "extensionVersion": "1.9.69",
+  "summary": "修复扩展版更新检测，后台读取版本并支持备用地址。",
   "script": "tengtengshe.user.js"
 }
