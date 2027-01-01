@@ -1,0 +1,6 @@
+{
+  "version": "1.9.57",
+  "extensionVersion": "1.9.57",
+  "summary": "移除 EX 助手及相关入口，保留藤藤蛇自身功能。",
+  "script": "tengtengshe.user.js"
+}
