@@ -1,6 +1,7 @@
 {
-  "version": "1.9.70",
-  "extensionVersion": "1.9.70",
-  "summary": "修复培育屋混合托管分批喂普通树果。",
-  "script": "tengtengshe.user.js"
+  "version": "1.9.72",
+  "extensionVersion": "1.9.72",
+  "summary": "v1.9.72 测试版：一键覆盖更新签名发行；手机或商店安装仍用手动 ZIP。",
+  "script": "tengtengshe.user.js",
+  "extensionUpdate": "tengtengshe-v1.9.72-update.json"
 }
