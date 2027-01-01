@@ -1,6 +1,6 @@
 {
-  "version": "1.9.57",
-  "extensionVersion": "1.9.57",
-  "summary": "移除 EX 助手及相关入口，保留藤藤蛇自身功能。",
+  "version": "1.9.60",
+  "extensionVersion": "1.9.60",
+  "summary": "修正特殊形态组队互斥，增加未来路闪预测及今日团闪本地垫刀监控。",
   "script": "tengtengshe.user.js"
 }
