@@ -1,6 +1,6 @@
 {
-  "version": "1.9.69",
-  "extensionVersion": "1.9.69",
-  "summary": "修复扩展版更新检测，后台读取版本并支持备用地址。",
+  "version": "1.9.70",
+  "extensionVersion": "1.9.70",
+  "summary": "修复培育屋混合托管分批喂普通树果。",
   "script": "tengtengshe.user.js"
 }
