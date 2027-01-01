@@ -32,8 +32,8 @@
       const response = await fetch('downloads/tengtengshe-release.json', { cache: 'no-store' });
       if (!response.ok) throw Error();
       const info = await response.json();
-      if (typeof info.version !== 'string' || !/^\d+\.\d+\.\d+$/.test(info.version)) throw Error();
-      if (typeof info.extensionVersion !== 'string' || !/^\d+\.\d+\.\d+$/.test(info.extensionVersion)) throw Error();
+      if (typeof info.version !== 'string' || !/^\d+\.\d+\.\d+(?:\.\d+)?$/.test(info.version)) throw Error();
+      if (typeof info.extensionVersion !== 'string' || !/^\d+\.\d+\.\d+(?:\.\d+)?$/.test(info.extensionVersion)) throw Error();
       status.textContent = '官网扩展 v' + info.extensionVersion + ' · 油猴 v' + info.version + '。';
     } catch { status.textContent = '暂时无法读取版本，请稍后重试。'; }
     finally { button.disabled = false; }

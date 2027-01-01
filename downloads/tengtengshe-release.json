@@ -1,6 +1,6 @@
 {
-  "version": "1.9.63",
-  "extensionVersion": "1.9.63",
-  "summary": "修复手机面板拖动与伤害统计、任务看板及练级悬浮窗的默认位置。",
+  "version": "1.9.68.1",
+  "extensionVersion": "1.9.68.1",
+  "summary": "修复异色概率图鉴形态判定，增加自检逐项对比和诊断记录。",
   "script": "tengtengshe.user.js"
 }
