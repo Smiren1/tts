@@ -45,13 +45,13 @@
         <h1 id="hero-title">藤藤蛇大人<span>冒险助手</span></h1>
         <p class="lead">把繁杂的游戏数据整理在一起。查看预测、规划队伍，陪你从培育屋走到地下洞窟。</p>
         <div class="hero-actions" id="download">
-          <a class="button primary" href="downloads/tengtengshe-v1.9.70.zip" download>
-            <svg class="icon"><use href="#i-download"/></svg> 下载扩展 v1.9.70
+          <a class="button primary" href="downloads/tengtengshe-v1.9.72.zip" download>
+            <svg class="icon"><use href="#i-download"/></svg> 下载扩展 v1.9.72
           </a>
           <a class="button primary" href="downloads/tengtengshe.user.js" target="_blank" rel="noopener">安装 / 更新油猴版</a>
           <a class="button secondary" href="#install">查看安装指南 <svg class="icon"><use href="#i-arrow"/></svg></a>
         </div>
-        <p class="release-label"><span class="badge">测试版</span> 扩展 v1.9.70 · 油猴 v1.9.70</p>
+        <p class="release-label"><span class="badge">测试版</span> 扩展 v1.9.72 · 油猴 v1.9.72</p>
       </div>
       <div class="hero-art" aria-label="双藤藤蛇与藤蔓主题插画">
         <div class="art-grid"></div>
@@ -145,19 +145,20 @@
       <div class="install-panel">
         <p class="kicker">GET STARTED</p><h2 id="install-title">安装指南</h2>
         <div class="userscript-guide"><h3>油猴版</h3><p>先安装 Tampermonkey 或兼容的用户脚本管理器，再点击「安装 / 更新油猴版」。已有旧版时，在管理器中确认覆盖更新。开启管理器的自动检查更新后，后续版本可由管理器更新。</p><p>请停用同时运行的 Chrome 扩展或旧版脚本。油猴版的后台保活受浏览器限制。</p><button type="button" class="button secondary" id="check-user-version">检查官网版本</button><span id="user-version-status" role="status" aria-live="polite"></span></div>
-        <h3 class="extension-guide-title">Chrome 扩展版</h3><p>扩展更新时下载 ZIP，解压覆盖原扩展目录，再到浏览器扩展管理页点击「重新加载」。网页无法直接覆盖电脑上的目录。</p>
+        <h3 class="extension-guide-title">Chrome 扩展版</h3><p>本地加载的 Chrome 扩展可在更新提示中选择「安装更新」，按提示选择原扩展目录。无法使用一键更新时，可下载 ZIP，解压覆盖后在扩展管理页重新加载。</p>
         <ol class="steps">
           <li><span>01</span><div><h3>下载并解压</h3><p>下载 ZIP，解压到固定文件夹，确认里面有 manifest.json。</p></div></li>
           <li><span>02</span><div><h3>打开扩展管理</h3><p>在 Chrome 地址栏输入 <code>chrome://extensions</code>，开启开发者模式。</p></div></li>
-          <li><span>03</span><div><h3>加载已解压的扩展程序</h3><p>选择刚才的解压文件夹，然后刷新游戏页面。更新时可将新版解压到原扩展目录，再点击扩展卡片上的重新加载。</p></div></li>
+          <li><span>03</span><div><h3>加载已解压的扩展程序</h3><p>选择刚才的解压文件夹，然后刷新游戏页面。更新时可按提示一键安装，或将新版解压到原扩展目录后重新加载。</p></div></li>
         </ol>
       </div>
       <aside class="notice" id="updates" aria-labelledby="updates-title">
         <p class="kicker">RELEASE NOTES</p><h2 id="updates-title">更新日志</h2>
-        <div class="release-top"><strong>v1.9.70</strong><span class="badge">测试版</span></div>
-        <ul><li>修复混合托管在普通树果不足时等待自然产蛋的问题。关闭「只喂到立刻出蛋」后可分批喂果。</li></ul>
+        <div class="release-top"><strong>v1.9.72</strong><span class="badge">测试版</span></div>
+        <ul><li>Chrome 本地加载的扩展支持一键覆盖更新。移动端或无法选择目录时可手动安装 ZIP。</li><li>油猴版同步至 v1.9.72，由脚本管理器处理更新。</li></ul>
         <p class="known"><b>测试说明</b> 已完成本地检查，实际游戏内效果仍需验证。</p>
         <details class="release-history"><summary>查看历史版本</summary>
+          <p>v1.9.70 · 修复普通树果不足时等待自然产蛋的问题。</p>
           <p>v1.9.69 · 修复扩展版更新检查。</p>
           <p>v1.9.68.1 · 修复图鉴形态判定，保留自检详细诊断。</p>
           <p>v1.9.68 · 增加自检详细对比和诊断导出。</p>
