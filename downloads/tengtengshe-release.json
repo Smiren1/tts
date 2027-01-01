@@ -1,7 +1,7 @@
 {
-  "version": "1.9.72",
-  "extensionVersion": "1.9.72",
-  "summary": "v1.9.72 测试版：一键覆盖更新签名发行；手机或商店安装仍用手动 ZIP。",
+  "version": "1.9.76",
+  "extensionVersion": "1.9.76",
+  "summary": "v1.9.76 正式更新已发布：新增最新功能与修复，桌面解压版支持一键覆盖更新。",
   "script": "tengtengshe.user.js",
-  "extensionUpdate": "tengtengshe-v1.9.72-update.json"
+  "extensionUpdate": "tengtengshe-v1.9.76-update.json"
 }
