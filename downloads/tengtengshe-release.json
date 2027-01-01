@@ -1,6 +1,6 @@
 {
-  "version": "1.9.61",
-  "extensionVersion": "1.9.61",
-  "summary": "优化更新弹窗，进入游戏后检查版本，页面可见时每 15 分钟检查一次。",
+  "version": "1.9.63",
+  "extensionVersion": "1.9.63",
+  "summary": "修复手机面板拖动与伤害统计、任务看板及练级悬浮窗的默认位置。",
   "script": "tengtengshe.user.js"
 }
