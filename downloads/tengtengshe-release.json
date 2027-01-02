@@ -1,7 +1,7 @@
 {
-  "version": "1.9.106",
-  "extensionVersion": "1.9.106",
-  "summary": "v1.9.106 已发布：适配游戏 v0.6.422，修复好友借用、V 阶形态加成、彩粉蝶提示与界面兼容；手机或商店安装请下载 ZIP。",
+  "version": "1.9.109",
+  "extensionVersion": "1.9.109",
+  "summary": "v1.9.109 已发布：自动练级补人优先保留队伍中仍可练级的成员，避免因仓库候选排序反复换人；手机或商店安装请下载 ZIP。",
   "script": "tengtengshe.user.js",
-  "extensionUpdate": "tengtengshe-v1.9.106-update.json"
+  "extensionUpdate": "tengtengshe-v1.9.109-update.json"
 }
