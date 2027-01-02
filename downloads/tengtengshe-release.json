@@ -1,7 +1,7 @@
 {
-  "version": "1.9.76",
-  "extensionVersion": "1.9.76",
-  "summary": "v1.9.76 正式更新已发布：新增最新功能与修复，桌面解压版支持一键覆盖更新。",
+  "version": "1.9.78",
+  "extensionVersion": "1.9.78",
+  "summary": "v1.9.78 已发布：地下刷新主题理论概率（只读），显示概率与成本，不自动刷新；手机或商店安装请下载 ZIP。",
   "script": "tengtengshe.user.js",
-  "extensionUpdate": "tengtengshe-v1.9.76-update.json"
+  "extensionUpdate": "tengtengshe-v1.9.78-update.json"
 }

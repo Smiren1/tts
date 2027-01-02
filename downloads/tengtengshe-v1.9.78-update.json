@@ -1,0 +1,1617 @@
+{
+  "schema": 1,
+  "payload": {
+    "kind": "snivy-extension-update",
+    "schema": 1,
+    "extensionVersion": "1.9.78",
+    "releasedAt": "2027-01-02T00:24:04.157Z",
+    "summary": "v1.9.78：新增地下刷新主题理论概率面板（只读）。基于新版游戏真实排除规则显示各主题出现/不出概率，展示本次与下次成本，并仅对当前账号可信手动刷新记录实际对照；不自动刷新、不花碎片。",
+    "zip": {
+      "name": "tengtengshe-v1.9.78.zip",
+      "size": 6153547,
+      "sha256": "c6c6a5b8b383008ddc4eaa0f8436374a34d74592f22a20139f4de5cc06dc40ef"
+    },
+    "files": [
+      {
+        "path": "地下预测说明-v1.9.45.md",
+        "size": 628,
+        "sha256": "fc46ec13a503fe09d4bbd27d68c8199863b537665b1684bb8ab4d7437b10b9c7"
+      },
+      {
+        "path": "更新弹窗说明-v1.9.61.md",
+        "size": 647,
+        "sha256": "137f4712f0893f97a9e2ab558d9e2a1e893631a62b38ab7509dca7b52d94f4d3"
+      },
+      {
+        "path": "基拉祈PC许愿说明-v1.9.49.md",
+        "size": 589,
+        "sha256": "ffc86b1680b15ba8eb4dacf6e706e9c0840c064cbdd0d5c5e5902fc2da489d0a"
+      },
+      {
+        "path": "今日团闪垫刀说明-v1.9.58.md",
+        "size": 640,
+        "sha256": "bff7f24b299b5db86c628662ced843a2943a96049cfe7f13a1671713c4664396"
+      },
+      {
+        "path": "普通垫刀说明-v1.9.48.md",
+        "size": 947,
+        "sha256": "ea4c84430569c51f2600341f2e4706055324a0e785285faba46372d42e0387ac"
+      },
+      {
+        "path": "手机面板拖动说明-v1.9.62.md",
+        "size": 569,
+        "sha256": "e74972317c4942478cec3485a60e8c3df02854a3b6662867f45acd96e2c2d6d0"
+      },
+      {
+        "path": "特殊形态组队说明-v1.9.60.md",
+        "size": 703,
+        "sha256": "d5484166753824eed0041b8e7ac67df5ebbe2aa521be19768fab4bc8d37968e6"
+      },
+      {
+        "path": "未来路闪预测说明-v1.9.59.md",
+        "size": 740,
+        "sha256": "df69cf4437f7e5534451f6d181455f9090813ee04dda4a78af1ac3538e84a230"
+      },
+      {
+        "path": "异色过K说明-v1.9.46.md",
+        "size": 1117,
+        "sha256": "7dcb715551f420956e69416926e7c60e2678d89a37a4265439766d9433378631"
+      },
+      {
+        "path": "至尊晶洞预测修正-v1.9.47.md",
+        "size": 724,
+        "sha256": "e72f0a772f9b41f5c0e07a35c79593611148b42b6ef044b5a344eda4835c4a53"
+      },
+      {
+        "path": "action-popup.css",
+        "size": 5945,
+        "sha256": "71ab9b30158fc81661d8ed29a0baa9e124df9428b77c8de0487fb7ffc1b33db4"
+      },
+      {
+        "path": "action-popup.html",
+        "size": 8415,
+        "sha256": "9263c625d47571d299a7c58635f44675073f582b854a7331c937a5a5c500d128"
+      },
+      {
+        "path": "action-popup.js",
+        "size": 17979,
+        "sha256": "5b6a6faabcdeda50204a790af2c09c8199aaf25b2b1398b9c5440cb65f3ec9b2"
+      },
+      {
+        "path": "background.js",
+        "size": 50709,
+        "sha256": "09b002c5eab03aa2146c5651fa91c9a010c58100b814483bb33927152ddf1654"
+      },
+      {
+        "path": "candy-sim.js",
+        "size": 42719,
+        "sha256": "4a815b91026d9ca98a56220f53fc2f596adc1f0ed23d96247f4755b5c1a738ca"
+      },
+      {
+        "path": "celebi-popup.js",
+        "size": 3385,
+        "sha256": "97b51340d8d1b53f52704c0a1bd7d6f305da0c2e028c67536f766421e7d06b95"
+      },
+      {
+        "path": "celebi/content/content_main.js",
+        "size": 68823,
+        "sha256": "2f7497c9effbe26c4f86516914e163037834740bcc3f3e971ec885a50483b896"
+      },
+      {
+        "path": "celebi/content/hud.css",
+        "size": 50923,
+        "sha256": "528db1f2c886edbaffd1a17ef96992dadaacf37c6e60b86f65334b6358d979ed"
+      },
+      {
+        "path": "celebi/content/hud.js",
+        "size": 109475,
+        "sha256": "1d422945e3282de8ab0d6290f4066912ed987eff99b68b9de18af1bb23b51a60"
+      },
+      {
+        "path": "celebi/page/bridge_main.js",
+        "size": 25341,
+        "sha256": "b56a550d514a6c064b1eaaf32436207944da2ad6d50d459c1a24bc4f0c4c0194"
+      },
+      {
+        "path": "celebi/page/hunter_controller.js",
+        "size": 64093,
+        "sha256": "89fc0e97b20a0f6430ed42f217f1ed3093c29c607ecdeb9b94823bb78dc719c6"
+      },
+      {
+        "path": "celebi/page/proxy_trap.js",
+        "size": 2480,
+        "sha256": "e61f9e01e7273c5759601e55f734873ce95ff6e64ad25c53029cdada876fd4bf"
+      },
+      {
+        "path": "celebi/shared/constants.isolated.js",
+        "size": 6984,
+        "sha256": "642d7596a67454ffa496135c1cadf51ee2c4a3209fb45a0f5657b0fb49101440"
+      },
+      {
+        "path": "celebi/shared/constants.js",
+        "size": 6984,
+        "sha256": "642d7596a67454ffa496135c1cadf51ee2c4a3209fb45a0f5657b0fb49101440"
+      },
+      {
+        "path": "celebi/shared/encounter_engine.js",
+        "size": 105681,
+        "sha256": "a7d21c9835d3f0bacd265b6ba48be0c9ab5a8ae7aa3a2196bb021e3be8ca98de"
+      },
+      {
+        "path": "celebi/shared/fixed_rng.js",
+        "size": 6443,
+        "sha256": "7aa0fea1ea4109c8b3595585d454ab32238c68b3b10e95f57c32e0039fab70b1"
+      },
+      {
+        "path": "celebi/shared/spot_allocator.js",
+        "size": 8522,
+        "sha256": "f07a7d21d864ff2f66b7e3222c39995ee4eec7f5296b6497def2608e5b78de43"
+      },
+      {
+        "path": "chapter-restart-ui.js",
+        "size": 7800,
+        "sha256": "2e37eb4d76a7313507f4a15714e3ffe10d378778e5f53c3e39dd66d4466f3eba"
+      },
+      {
+        "path": "chapters-data.js",
+        "size": 25051,
+        "sha256": "7a212a293d7bf2e9a33b75721cfdb6f083633539c5304022f4f15188be2666ac"
+      },
+      {
+        "path": "content.js",
+        "size": 976371,
+        "sha256": "41aa1e07d3b3bd2167695e905f227eb2c23fc6477b8cfece5b6080407cfb6c3a"
+      },
+      {
+        "path": "coop.js",
+        "size": 3332,
+        "sha256": "72f961f2621b9e06b734b9a89f9e78cef30eb602ef2e50e2c16a86fe9aff62e2"
+      },
+      {
+        "path": "daily-tools/data/priors.json",
+        "size": 136250,
+        "sha256": "70255a02a567c111bfb5a8976f5528d86cb3df97bac3f52957efcafa49f525c2"
+      },
+      {
+        "path": "daily-tools/icons/snivy-theme.png",
+        "size": 385862,
+        "sha256": "6eb6d00991b32a48191f3007624ec9be99527b533cc9719caa3e8584859f82d8"
+      },
+      {
+        "path": "daily-tools/icons/snivy.png",
+        "size": 596734,
+        "sha256": "37d445af07b286238e78bbb2408b838e1b4e702a80fa491a7cae252d8ee82080"
+      },
+      {
+        "path": "daily-tools/icons/wechat-tip.png",
+        "size": 93775,
+        "sha256": "5fcaf861125c0a7c92dbf4b12b991e21935dae2b59fb5bc068e4fb778f319561"
+      },
+      {
+        "path": "daily-tools/launcher.css",
+        "size": 2948,
+        "sha256": "aeb46c1a5a742485bbe6a2e2421f9e3a5505738a09e425b4e2681dd36214c4ca"
+      },
+      {
+        "path": "daily-tools/launcher.html",
+        "size": 1565,
+        "sha256": "e580e85141fdb890a74c7648c41e9c6c364e72a313ac47beb4097fa534b3e09c"
+      },
+      {
+        "path": "daily-tools/launcher.js",
+        "size": 1910,
+        "sha256": "2a888cd8f0585f5b39494520cb28bf26ccc85d360e6a64cb4dfc2e20c82a97b4"
+      },
+      {
+        "path": "daily-tools/sandbox/away-model.js",
+        "size": 11779,
+        "sha256": "75d38e638242447447939c38bca9076b76dadee22214d226d02cb755ef059c42"
+      },
+      {
+        "path": "daily-tools/sandbox/away.html",
+        "size": 215,
+        "sha256": "50b2e9f3ea2ed539d754e72502741502686df93df1ed1a3bf524ee191fc899ee"
+      },
+      {
+        "path": "daily-tools/sandbox/elite/battle-data.js",
+        "size": 692649,
+        "sha256": "d1250ca0fbccf118007b70f36f4b5dbb41059765395b150e4d6db1f60d8e77ec"
+      },
+      {
+        "path": "daily-tools/sandbox/elite/dex-weather.js",
+        "size": 43989,
+        "sha256": "0abe4d35758d99331f2c825a14db607a11f45cbe8ee5877b34373f178e33d8cd"
+      },
+      {
+        "path": "daily-tools/sandbox/elite/elite-environment.js",
+        "size": 5552,
+        "sha256": "a9e674c95092ddedd1b31dfa74dcf0a9cf4eda35113ec0dd18a10d6a094b6285"
+      },
+      {
+        "path": "daily-tools/sandbox/elite/encounters.js",
+        "size": 10152,
+        "sha256": "a357b1d22457ece29781c8f010e4fbaf85b64eb34216d6e6261b76df6d4934f5"
+      },
+      {
+        "path": "daily-tools/sandbox/elite/lab.html",
+        "size": 516,
+        "sha256": "32d417235bb262559d7ab2248b4379646b007265a22295c55313bbe2383d6e9b"
+      },
+      {
+        "path": "daily-tools/sandbox/elite/lab.js",
+        "size": 12227,
+        "sha256": "9a1f42a6d189cb67daa8e54877c19d0308519fcca3726882f681eab3c85d482f"
+      },
+      {
+        "path": "daily-tools/sandbox/elite/model.js",
+        "size": 10531,
+        "sha256": "805eecd33a18a073b033cbc2dea423c47b16b3da477c8ba52bd7944a90e015ed"
+      },
+      {
+        "path": "daily-tools/sandbox/elite/native.js",
+        "size": 35029,
+        "sha256": "2d6444447a94141302560e8763d7ca871e2f600844aadbdf8cba0f51b6c79911"
+      },
+      {
+        "path": "daily-tools/sandbox/elite/species-registry.js",
+        "size": 52763,
+        "sha256": "df26c4ac92278f38ff5de8ce50211c4e06384ee9c6ae64090d6f26d2188a607d"
+      },
+      {
+        "path": "daily-tools/sandbox/engine-battle.js",
+        "size": 90137,
+        "sha256": "ecc947753eeef6b2b8b7e5c837bd56d06f0e87b0cedb0e78681dae652351d7d2"
+      },
+      {
+        "path": "daily-tools/sandbox/engine-core.js",
+        "size": 127012,
+        "sha256": "8887532b3745378ce539175bb8fd3fe7d0d748bc065c3b862924324297cedf22"
+      },
+      {
+        "path": "daily-tools/sandbox/engine-tasks.js",
+        "size": 19375,
+        "sha256": "1e9d52554ba212acd7d40348cd863f7ce5e7d9027f597d4fa022781e15332f68"
+      },
+      {
+        "path": "daily-tools/sandbox/engine-world.js",
+        "size": 95451,
+        "sha256": "3e5040f571af1ad3aeb8676650169577d38ea1d485a1c10261b07be50ab53d92"
+      },
+      {
+        "path": "daily-tools/sandbox/engine.html",
+        "size": 618,
+        "sha256": "c9f2eb9b5836907deea554ea626d4245b82d4108014595cd588b719fc9384a42"
+      },
+      {
+        "path": "daily-tools/sandbox/engine.js",
+        "size": 25036,
+        "sha256": "eed92011aab3ed71a58a3c99674d91e63f69781d571b3bf251ec9bbdbca52b78"
+      },
+      {
+        "path": "daily-tools/sandbox/tower-dog-worker.js",
+        "size": 5012,
+        "sha256": "26f55010e84829bbc8b1e4a9bc89731380b7658e276fcd86307c714f6db91353"
+      },
+      {
+        "path": "daily-tools/sandbox/tower-dog.js",
+        "size": 15574,
+        "sha256": "5237599a8918f4916d47463fed236acc61a55f0d47228cd5171015a5b19a4bd7"
+      },
+      {
+        "path": "daily-tools/src/activity-protect.js",
+        "size": 7891,
+        "sha256": "b4792884369da86fb32b0684e58bdc3501d5a65985d75d5825a9288eb10280ac"
+      },
+      {
+        "path": "daily-tools/src/away-roll.js",
+        "size": 13497,
+        "sha256": "8966d6381f99ece1d05d4687336259141f16e2e45d031b60aa3fbce475266372"
+      },
+      {
+        "path": "daily-tools/src/away.js",
+        "size": 14749,
+        "sha256": "1cf642648690bb2e72a9992e493af9959379b2ae68fd1dd941bd27184471b42c"
+      },
+      {
+        "path": "daily-tools/src/battle.js",
+        "size": 52940,
+        "sha256": "4d1080dfb07a3fe92abd203433f8718b0bf099c0bdb19937e830152481df4bb4"
+      },
+      {
+        "path": "daily-tools/src/capture-forecast.js",
+        "size": 6487,
+        "sha256": "a781b7136c311af5955b113ed743dd3a5146a466fa934c41baf9e35b79dbdd9e"
+      },
+      {
+        "path": "daily-tools/src/capture-inline.css",
+        "size": 440,
+        "sha256": "cb6575d0892d65c27176d571cb87e0aae1cab2276f22f92f5b95953e980df275"
+      },
+      {
+        "path": "daily-tools/src/capture-inline.js",
+        "size": 5188,
+        "sha256": "6719e80e7fe795a4765da5c2bcd3adcc8fb334c7b0f8b14a09823a5e6ba8004a"
+      },
+      {
+        "path": "daily-tools/src/capture-k.js",
+        "size": 43529,
+        "sha256": "520712ab83530759a012a0dfd980604c342b64ee9c70e7f6dd9d1d76e12e8f24"
+      },
+      {
+        "path": "daily-tools/src/capture-over-k.js",
+        "size": 14890,
+        "sha256": "41595a642fa00566c6e8978a181328a43319b8566e07a6976abfe7867e452b91"
+      },
+      {
+        "path": "daily-tools/src/casino.js",
+        "size": 19390,
+        "sha256": "3a6f0601f8058ed1f83f921e063fd482ed49c8f979d0f75744d5eb010ce3c8ed"
+      },
+      {
+        "path": "daily-tools/src/cave-refresh-advisor.js",
+        "size": 12824,
+        "sha256": "dbb993d9f284ac4ca64b8c3be4768b0b78d9250f1828c5876837f590409e6a75"
+      },
+      {
+        "path": "daily-tools/src/core.js",
+        "size": 26575,
+        "sha256": "a087f8d271051b94387e10d847947c9832854133338e569101f7af06b0c48d1b"
+      },
+      {
+        "path": "daily-tools/src/daily-one.js",
+        "size": 25965,
+        "sha256": "2f955b4caa2c5b9223d41a064b02fc2891cbed537a2e6cee4f188570e8e12a81"
+      },
+      {
+        "path": "daily-tools/src/data.js",
+        "size": 75901,
+        "sha256": "72a54f18600b39551e389c5bc99305dc109f8cc4fd001cc835d2adcb52afb916"
+      },
+      {
+        "path": "daily-tools/src/elite-lab.js",
+        "size": 24754,
+        "sha256": "b82b794829714e2fc22e63c1a0423c79905a8ff856483441f75a18b3162f6054"
+      },
+      {
+        "path": "daily-tools/src/elite-place.js",
+        "size": 12482,
+        "sha256": "83e29ec6a7158bfb15e2d91a2898b73fe53e5aac745fa1b889ac9bca4aaa2834"
+      },
+      {
+        "path": "daily-tools/src/engine-client.js",
+        "size": 18233,
+        "sha256": "506631b29104547ab24ebd51b7473475ec85731dc15d906f4383bf53892751f6"
+      },
+      {
+        "path": "daily-tools/src/event-sim.js",
+        "size": 23773,
+        "sha256": "1dac427141c3bfd76c079f02453a4a9639a4a19e013397d77f4a7097bc099e0e"
+      },
+      {
+        "path": "daily-tools/src/extras.js",
+        "size": 56668,
+        "sha256": "8a5919112ab8c25c6895c2cbbb15a35cb8cca70c797e1fd0a844a3fb4e596365"
+      },
+      {
+        "path": "daily-tools/src/forecast.js",
+        "size": 42942,
+        "sha256": "e09b90e0dabb561763340e470230025c5b887d07854501e7526b6a783047b579"
+      },
+      {
+        "path": "daily-tools/src/friend-directory.js",
+        "size": 5549,
+        "sha256": "bc1ff3a78a2e8e1b30fb66a8ad7c02897bb935f7b9335155a318314b33c18c18"
+      },
+      {
+        "path": "daily-tools/src/friend-style.js",
+        "size": 2587,
+        "sha256": "71ff9b27eeec52f6488695540f313f13abb2dcf5bf0a35f1a54115e6d8aa3cbd"
+      },
+      {
+        "path": "daily-tools/src/gem-plan.js",
+        "size": 22334,
+        "sha256": "9d1359c5232925b958b10b010aa6ca39596c6401084bf3e0e911b6b9afb81fab"
+      },
+      {
+        "path": "daily-tools/src/goal-model.js",
+        "size": 11295,
+        "sha256": "03abe008c558ee628359e330312519d4e46b413f9908f2792097bf33f90feced"
+      },
+      {
+        "path": "daily-tools/src/grass-preview.js",
+        "size": 7882,
+        "sha256": "81b9dd23a5a93c7dab5e4168128c9a98bd4fe8f8022d6849dfd69eb8d7981881"
+      },
+      {
+        "path": "daily-tools/src/insights.js",
+        "size": 111019,
+        "sha256": "3c0d759cf38f5e0f5b7f84942140c8602d96017a55a78aa81cd6972e19cc08cf"
+      },
+      {
+        "path": "daily-tools/src/main.js",
+        "size": 52060,
+        "sha256": "e5a39398d063f78d8151375821bd68acadd2ddda7c8c91b8698653dd10b2ac29"
+      },
+      {
+        "path": "daily-tools/src/map-guide.js",
+        "size": 17913,
+        "sha256": "36b08f9e2509a290d9f292668a62110acac16e68c0c28a2d8018d568bd5965bd"
+      },
+      {
+        "path": "daily-tools/src/mega-boss.js",
+        "size": 11585,
+        "sha256": "b061983e37bb1df82b2526711fb95ae7230d03aede0209f7e5d6e67f99c701f1"
+      },
+      {
+        "path": "daily-tools/src/mega.js",
+        "size": 29578,
+        "sha256": "78befac1122ccfa0bfae1af05b2292c87b5e9a394eabf4e77948b6c89ab7824d"
+      },
+      {
+        "path": "daily-tools/src/merged-extras.js",
+        "size": 1128,
+        "sha256": "2d5e74d1593bc477eac0111c1376ecc10745c38d971e901ecab562d35992318d"
+      },
+      {
+        "path": "daily-tools/src/move-settings.js",
+        "size": 4710,
+        "sha256": "92e81996211a0a5f0816d9cf8921e93a4a44723062290faaee4b06f3bebc5a98"
+      },
+      {
+        "path": "daily-tools/src/nursery.js",
+        "size": 21585,
+        "sha256": "ad7b5d47deab84ef1c4595ea793b42dd4195660bf9985809d04cb78f38a6b611"
+      },
+      {
+        "path": "daily-tools/src/page.js",
+        "size": 8529,
+        "sha256": "3112195f728c55eccde7489f3d732c9109b27ab21e5811e08e84a26680ab0335"
+      },
+      {
+        "path": "daily-tools/src/pilot-steps.js",
+        "size": 37458,
+        "sha256": "a36274960b5a65c466c15bc1893bbb715e0b1e0f6cfad3a8753ec6cc43eb686c"
+      },
+      {
+        "path": "daily-tools/src/pokeblock-advice-data.js",
+        "size": 103954,
+        "sha256": "13394a1dd2baa3e18a0e3b37658162620398a285ef12f08dd970b32cbc88d3d7"
+      },
+      {
+        "path": "daily-tools/src/pokeblock-advice.js",
+        "size": 10791,
+        "sha256": "4a47a2bc58e181f1e3287a4cd548a91c6c4a6e0e3bdd1898a22f2169058a3b93"
+      },
+      {
+        "path": "daily-tools/src/pokeblock-view.js",
+        "size": 37663,
+        "sha256": "eca0f05bb6276227cd6021df85d9bd89ea36e8f0f2893b5bd42da16dcc39825e"
+      },
+      {
+        "path": "daily-tools/src/pokeblock.js",
+        "size": 15133,
+        "sha256": "b623a578f919dea3c3b95c52ebea0de7551b3475c98f497a59dea23a67ced487"
+      },
+      {
+        "path": "daily-tools/src/power-ranking.js",
+        "size": 9009,
+        "sha256": "6f84ddb5c5c7f238a66dee054b0fd2111888b70866ddb9944f3b91aab67dc930"
+      },
+      {
+        "path": "daily-tools/src/predict.js",
+        "size": 26655,
+        "sha256": "8ef47fbe7d7f3dcc317b0e6b71a27f325b5459c66af0930d57292936e8364cf9"
+      },
+      {
+        "path": "daily-tools/src/priors.js",
+        "size": 7301,
+        "sha256": "b56df1366d4dff6ea5750e583a6f95280134b07b3091b02c13a1f2d4901feccb"
+      },
+      {
+        "path": "daily-tools/src/raid-pad-local.js",
+        "size": 6835,
+        "sha256": "d5e9bcc2627ee1f2b2189f0898b47c9408d74375592cb1464e04cb2895ca4f4e"
+      },
+      {
+        "path": "daily-tools/src/raid-today.js",
+        "size": 3076,
+        "sha256": "18b4cbc982df4497acd31f2fbd84db0fe3f87b75c3f095bd6668ec9b5d2c492d"
+      },
+      {
+        "path": "daily-tools/src/record.js",
+        "size": 9906,
+        "sha256": "b1195edea08aba66d7121d4f027f9b8db44f4a804912396a627a889b85aea865"
+      },
+      {
+        "path": "daily-tools/src/run-loot.js",
+        "size": 3510,
+        "sha256": "1c2790e5ec0faeb095b71ddefd1f4f23f5b668a49caacc0cd40a5dcab420c860"
+      },
+      {
+        "path": "daily-tools/src/settings-details.js",
+        "size": 6215,
+        "sha256": "b9c8ec089b1938392c524f70f5e2262ad881d09d45cbb2980f83d82841507e45"
+      },
+      {
+        "path": "daily-tools/src/settings-hub.js",
+        "size": 10784,
+        "sha256": "21eada48a82829b48aa822d027676e955b8a6ef8acd1035ddc4c3e5cb20ce765"
+      },
+      {
+        "path": "daily-tools/src/sim.js",
+        "size": 43225,
+        "sha256": "beb7f3bf2044b5e44eba02b55a833401e9e9a788d687efafce81731a6e4f2fd8"
+      },
+      {
+        "path": "daily-tools/src/slots-plan.js",
+        "size": 12015,
+        "sha256": "755fa7036d1bb2bc3ae5e33368aa8dad13aa9690f4d309778d1db3b87e798881"
+      },
+      {
+        "path": "daily-tools/src/snivy-modules.js",
+        "size": 58553,
+        "sha256": "b1ddd4942598a0d48e7b3d0cb1b7f298f874ba6e0f10fa374a6efd56bb3c6d4f"
+      },
+      {
+        "path": "daily-tools/src/split.js",
+        "size": 10987,
+        "sha256": "e5c2529451acf13b753aa3b9b1858940a74198bf857e1307e9f457599d780e35"
+      },
+      {
+        "path": "daily-tools/src/store.js",
+        "size": 14170,
+        "sha256": "2f49964342218b6f8aa29e0b46e634cf0c1511cbf42cb5027ee48b8b0d0656b4"
+      },
+      {
+        "path": "daily-tools/src/tower-dog-style.js",
+        "size": 4730,
+        "sha256": "7d263da8c36a32cf81cc228fcce37f21807f0a637d8973ca487b3e9b2e070ce7"
+      },
+      {
+        "path": "daily-tools/src/tower-dog.js",
+        "size": 17789,
+        "sha256": "c4cdcf4f15714b13c6a40ed8cb0aa56d6a20507f9501be5ff55ce5f0c8ccc7e1"
+      },
+      {
+        "path": "daily-tools/src/trade.js",
+        "size": 3862,
+        "sha256": "354e8437ff64a997e735d056a0897c16ad0a023641919ae0a95c9209953c109a"
+      },
+      {
+        "path": "daily-tools/src/trip-time.js",
+        "size": 1381,
+        "sha256": "2a6f592843d10133a9e85ddb7a44a0405db2ad6d13c4ade29aae542a55cf580d"
+      },
+      {
+        "path": "daily-tools/src/ui-style.js",
+        "size": 117743,
+        "sha256": "b2d21d1e7a647335149d660513ebdc08d8879f57951d2d9089f27c83528ce29a"
+      },
+      {
+        "path": "daily-tools/src/ui.js",
+        "size": 67653,
+        "sha256": "9fa546d8057c1fd0b9a52f1a6c569ceb0667e0c55f13c3e83ceab523e20a8296"
+      },
+      {
+        "path": "daily-tools/src/under-audit.js",
+        "size": 16953,
+        "sha256": "b896dd72a11a2bf0a082114016e098ab490fc5cc94fe837779abd6c5021adf67"
+      },
+      {
+        "path": "daily-tools/src/under-pilot.js",
+        "size": 9297,
+        "sha256": "84a7165fba375b9f8a34c2e6501f033e66ee1ffa984af7b3de2de38fd13b7f6b"
+      },
+      {
+        "path": "daily-tools/src/underground.js",
+        "size": 133651,
+        "sha256": "048a32a162904d28e7b3fb39d67ebffb988196acfac17e8f5b06e7fd03269125"
+      },
+      {
+        "path": "daily-tools/src/unified-diagnostics.js",
+        "size": 6290,
+        "sha256": "c670dea3fa25a6342498e778e834c8368748263acd2bcff193c3b1a12586efdb"
+      },
+      {
+        "path": "daily-tools/src/views.js",
+        "size": 154174,
+        "sha256": "4097310436d18790d498e6392503395c1ff6904c540610c34abd9279b003a352"
+      },
+      {
+        "path": "daily-tools/src/watchdog.js",
+        "size": 1094,
+        "sha256": "2d44d8b5e3ca3a0d8c0f1a8d5a02af52cb4806b4d8831515f9053006c69b35b8"
+      },
+      {
+        "path": "daily-tools/src/world.js",
+        "size": 39679,
+        "sha256": "059da24eabb7b6fbd72152b98555c8b7389eec72d3cbdc54cec833d68cbaadec"
+      },
+      {
+        "path": "daily-tools/src/yield-guard.js",
+        "size": 5721,
+        "sha256": "03e099cf7ef4ad28cfd8b2cb8b2fe9f30f692147e5f87004173a9128d8aaddff"
+      },
+      {
+        "path": "daily-tools/stone/bridge.js",
+        "size": 10067,
+        "sha256": "8d3880633ea9da0c02039377374d3a87f97a4a8abd9b67d9a7a3ef4ff49e7701"
+      },
+      {
+        "path": "daily-tools/stone/candy.js",
+        "size": 21037,
+        "sha256": "2969e0e9ed3fac9d27aef0e40c3b830d40d47dfcb809a0aa98d6a2feaed1acbd"
+      },
+      {
+        "path": "daily-tools/stone/cave-battle.js",
+        "size": 19051,
+        "sha256": "d428c15202e1710e3bb79291befceb55abda44320a9c6561d45bd46c8c0d8d79"
+      },
+      {
+        "path": "daily-tools/stone/cave-check.js",
+        "size": 10474,
+        "sha256": "5ef97b8ab435168ef183dd8e30d55df1f6c794339609dc83404e4c043e56c663"
+      },
+      {
+        "path": "daily-tools/stone/cave-data.js",
+        "size": 71900,
+        "sha256": "74a9fd0ecb9938c513a1f04043fde1fb9cf60a191bba868d36b7291e03e26868"
+      },
+      {
+        "path": "daily-tools/stone/cave-day.js",
+        "size": 23848,
+        "sha256": "a5b516584146ae91c1bc9cbfb1a46a639a22550c47e1f274a62e5376e42f3931"
+      },
+      {
+        "path": "daily-tools/stone/cave-io.js",
+        "size": 1080,
+        "sha256": "1892a061b46bec1eacfd7eab4efb6a0a9e41a4293ff19b4373b003ff7f1b1d8b"
+      },
+      {
+        "path": "daily-tools/stone/cave-lab.html",
+        "size": 331,
+        "sha256": "eada63000c9fb465e3af89a0a934c9bb2a670107e3378df391ac3e0553be99fd"
+      },
+      {
+        "path": "daily-tools/stone/cave-lab.js",
+        "size": 18943,
+        "sha256": "57b8dcfae5f85a3bf2980077e75f6ffeaaccbffa5da525b7e28c8f7e5cdedb7b"
+      },
+      {
+        "path": "daily-tools/stone/cave-model.js",
+        "size": 37366,
+        "sha256": "2bf54e76d2909a9d2ad5877c190e40289c24eedff906c6bc876c8d0b89dcba03"
+      },
+      {
+        "path": "daily-tools/stone/cave-poster.js",
+        "size": 7205,
+        "sha256": "ffe60b8c12e10450c892c4f1c93fd9df60b922e2e6ef33b28816c8012075ecc0"
+      },
+      {
+        "path": "daily-tools/stone/cave-rent.js",
+        "size": 24048,
+        "sha256": "9336d8c59165fc89f486a52b59dffc3054e0a27535739d2fe15f2610fab8f8b9"
+      },
+      {
+        "path": "daily-tools/stone/cave-report.js",
+        "size": 31175,
+        "sha256": "ff3dea1a19ac1fdca7897068b2feb408b825a17a0c33ea154bb4787e686eaa53"
+      },
+      {
+        "path": "daily-tools/stone/cave-route.js",
+        "size": 35542,
+        "sha256": "09f8f59df7a33f36415f39c10ee5bc8c9d1bee3a55b62ca28848c05068d6fb66"
+      },
+      {
+        "path": "daily-tools/stone/cave-stats.js",
+        "size": 411138,
+        "sha256": "1b1ac843612e00e81ec5284bb01a62479aa2ab4804d0ef8d9246881a5ff5c477"
+      },
+      {
+        "path": "daily-tools/stone/cave-supreme.js",
+        "size": 34774,
+        "sha256": "95af1bc8611957bda8a891665f720b153bc21e8dd95317f63232098292ba8386"
+      },
+      {
+        "path": "daily-tools/stone/cave-ui.js",
+        "size": 12305,
+        "sha256": "1e9de1c319385fc4a566124c6e32ac35e3189f453f5c2b1da78785deea337ec6"
+      },
+      {
+        "path": "daily-tools/stone/cave.js",
+        "size": 113361,
+        "sha256": "9b1195c4789a4f9b0bf6e8e07ed3e3752f7fd80b67d47e679ce9adfc55df7abe"
+      },
+      {
+        "path": "daily-tools/stone/core.js",
+        "size": 16355,
+        "sha256": "8d59c5833cac8b98910068f6d58d44476e6db8c15da60ad90d1c54ba45944b01"
+      },
+      {
+        "path": "daily-tools/stone/grass-data.js",
+        "size": 154891,
+        "sha256": "2dcbe64b9f525726350fcda854ada89c2e629a4c77b3487ad11783cb6ad95b2b"
+      },
+      {
+        "path": "daily-tools/stone/grass.js",
+        "size": 13412,
+        "sha256": "b30f7e614eb3aa933e08bc1b7ae706d8c9b244d2d7c04d3d087dd9d02437ed14"
+      },
+      {
+        "path": "daily-tools/stone/journal-art.js",
+        "size": 652552,
+        "sha256": "209bb79cca8c7eb37ce3dfa9876fd61db57a49e97e725328894336f97f63ff2e"
+      },
+      {
+        "path": "daily-tools/stone/personal.js",
+        "size": 563,
+        "sha256": "72ce161e1e9255dc885cab5517b68115af2593c73849506f696496e13932325f"
+      },
+      {
+        "path": "defaults.js",
+        "size": 32274,
+        "sha256": "289ac1d482212e68fca2a30ade2daa7cf81eb9e03a491cc2b8d09690d487c59a"
+      },
+      {
+        "path": "dex-data.js",
+        "size": 593609,
+        "sha256": "b0332cd123b5f124011d9a561cb3469999c2b5e573fcc7b6a88cd98c6e2fc02c"
+      },
+      {
+        "path": "dex-hunter.js",
+        "size": 266196,
+        "sha256": "bac4945c803fb20bac39244b5a68f9260cb51049c951fee082a9278f26dbdce1"
+      },
+      {
+        "path": "dex-jump.js",
+        "size": 23019,
+        "sha256": "eb9e8f8214efbd2b16483eb18a98e880a2088616d47e97fd0bdb57d2a86300e9"
+      },
+      {
+        "path": "event-team.js",
+        "size": 11452,
+        "sha256": "e0e3d155d6627d5a3bca07f85b48e23b9b2d4b58d29e5267a526ed9bd82d0ad7"
+      },
+      {
+        "path": "extension-update-core.js",
+        "size": 11393,
+        "sha256": "8c3f8b83d6872cd754b21f8cae01e4df06f2d5e0b60663b196590fc1fbe7d426"
+      },
+      {
+        "path": "extension-update.js",
+        "size": 7720,
+        "sha256": "5598f1b8c5d78489d5e7a3813659b4feb2090b3e100d951ce9cce8018c2fcf56"
+      },
+      {
+        "path": "extension-updater.css",
+        "size": 1629,
+        "sha256": "65b9235a48e27109a637b8b79c7f9c1a6fa208fed6f65dc523dff97708f6ba84"
+      },
+      {
+        "path": "extension-updater.html",
+        "size": 1631,
+        "sha256": "e3de3914d70b195a4dcf8cbe9110c14502954371dcf82ca6fc217df8629dce9c"
+      },
+      {
+        "path": "extension-updater.js",
+        "size": 12907,
+        "sha256": "7432b9961fbc75cff4ed748b836b2db5f7dc60b757a2220ff107cbcc2967b202"
+      },
+      {
+        "path": "family-plus-one.user.js",
+        "size": 6594,
+        "sha256": "6f3688e7bba9b20149c55e6cc96452e0f6193caa53bd973e934242ef10f60b5c"
+      },
+      {
+        "path": "farm-engine.js",
+        "size": 85356,
+        "sha256": "03690114436ee34a1d4ab8c546e693d6799f5e402a85dfee076c9427fa24adfa"
+      },
+      {
+        "path": "form-rows.js",
+        "size": 17218,
+        "sha256": "129c60af02268b8907403e1263fd011cbecd778b2ad2e6fa957100e8d2a0c19d"
+      },
+      {
+        "path": "friend-team.js",
+        "size": 8560,
+        "sha256": "ebf0eddee2c6e37da0fb01458dc807aeeba84a4eef8ad13ab4cd9b09208012cb"
+      },
+      {
+        "path": "game-ui.js",
+        "size": 9610,
+        "sha256": "45a6abce2e4e5bd2c4ed4b42f4203cc58d0c5f5776cf733532722b016d3859c1"
+      },
+      {
+        "path": "gem-bulk.css",
+        "size": 4933,
+        "sha256": "393ce3796101f4d2cdd1ff8c23b355bc3ec017559cb6d8ece9899f714c8b2398"
+      },
+      {
+        "path": "gem-bulk.js",
+        "size": 10339,
+        "sha256": "2b657b8ce478c51df22d97ba4d400899c0ba330ee070187dbfa78848522bbc17"
+      },
+      {
+        "path": "hud-panel.js",
+        "size": 50147,
+        "sha256": "0feb791f8614459b87978eba8aee52c44ab82d9d3b0bf085eac51b9f41067632"
+      },
+      {
+        "path": "icons/game/berry-oran.png",
+        "size": 296,
+        "sha256": "8081b7e07dc97076220ca08ff89dc7d11dd165891d7583f691a6761490cb6668"
+      },
+      {
+        "path": "icons/game/evolve-arrows.svg",
+        "size": 562,
+        "sha256": "981c2777e9c064439b728f871af76bf2d5bca894b6e243abd310e40aa2771e14"
+      },
+      {
+        "path": "icons/game/explorer-kit.png",
+        "size": 2981,
+        "sha256": "bbbb63f310c234468d0f649fb89c929c193aa446868562d45fd2ad1e19db51e4"
+      },
+      {
+        "path": "icons/game/fav-star.svg",
+        "size": 10809,
+        "sha256": "34b739b826f63143da5bbf620e008f88c02fa3010a74a16c56466750f73e82f1"
+      },
+      {
+        "path": "icons/game/gem-bug.png",
+        "size": 240,
+        "sha256": "be46cf6cd5bdaebab805c49cd05259c6baf2d1778955440bd5145cb6f6be85df"
+      },
+      {
+        "path": "icons/game/gem-dark.png",
+        "size": 215,
+        "sha256": "3d17b7eda294d8c692bceccfcc03ce09919c38dd3a80e439247e8cf9ddacc0b1"
+      },
+      {
+        "path": "icons/game/gem-dragon.png",
+        "size": 244,
+        "sha256": "d6285c553e8c5e7ccf059708c36e0f6594e481817222702e4f03587aeb0a6d8e"
+      },
+      {
+        "path": "icons/game/gem-electric.png",
+        "size": 229,
+        "sha256": "a0ed34e38db54821cfcddd0a3cfa630015ff457f0d42099db3699fb085a31d06"
+      },
+      {
+        "path": "icons/game/gem-fairy.png",
+        "size": 283,
+        "sha256": "1af87aabaab43ecec574c3b5e9b93db57306c8332b7af4ee4040c1a5c2c98c5e"
+      },
+      {
+        "path": "icons/game/gem-fighting.png",
+        "size": 245,
+        "sha256": "a1108325504c283622835ecc0b891cc95d34d48f4476e941f881e21b15be499d"
+      },
+      {
+        "path": "icons/game/gem-fire.png",
+        "size": 240,
+        "sha256": "f7f97131d02d91fbfabba54d8a6b4608c7067d2e781d243c038b554f816dea69"
+      },
+      {
+        "path": "icons/game/gem-flying.png",
+        "size": 244,
+        "sha256": "11b017861ed102a94c7c4fcb0f29aac620762dd765b95ae1c2eae369c08ed8f6"
+      },
+      {
+        "path": "icons/game/gem-ghost.png",
+        "size": 241,
+        "sha256": "7c80770d7596162b47e083172582a89cb0e569f1849d2068bb71500f884e5b1d"
+      },
+      {
+        "path": "icons/game/gem-grass.png",
+        "size": 245,
+        "sha256": "96436ccbd9042ebbdd6728c8560f2ac0a2da1f3dd2ef2adad84dc0cc3b9eec7a"
+      },
+      {
+        "path": "icons/game/gem-ground.png",
+        "size": 242,
+        "sha256": "97b20488375356d8c64282692b21e4a74487f89d5e724cb86dd43f8b690adf5d"
+      },
+      {
+        "path": "icons/game/gem-ice.png",
+        "size": 239,
+        "sha256": "aeb3a9c48b15fab887c42a912b143e292bbfa5a1b7c2f0dd113595e4c804fa1b"
+      },
+      {
+        "path": "icons/game/gem-normal.png",
+        "size": 233,
+        "sha256": "e324fd846ac6f53a11fe1b284a04b517a47b0588f5f38334de612f223dfb259f"
+      },
+      {
+        "path": "icons/game/gem-poison.png",
+        "size": 245,
+        "sha256": "d3a89e21ad43edf400a34c30ae3667226f08c9901c2a298f256e727a9d46b0d4"
+      },
+      {
+        "path": "icons/game/gem-psychic.png",
+        "size": 238,
+        "sha256": "3b1a1832df8156a3d07c2e13197afee45f8c2ab7a4036d9ae7920cf353ce1605"
+      },
+      {
+        "path": "icons/game/gem-rock.png",
+        "size": 246,
+        "sha256": "f5cfaa882b4f393cb69495a700e08477303ee8f8cef95fbae4d04682081a1f3d"
+      },
+      {
+        "path": "icons/game/gem-steel.png",
+        "size": 231,
+        "sha256": "5ebb9544b87b2e7f5f4d2fc37b05a7018bf6c0c1f83efd8f84b433111ae818e2"
+      },
+      {
+        "path": "icons/game/gem-water.png",
+        "size": 235,
+        "sha256": "13ea869ca576982a8abfea61c04b9944e44760f1dc913290b1366e3a624c12d2"
+      },
+      {
+        "path": "icons/game/geode-common.png",
+        "size": 2953,
+        "sha256": "96b5889c2f4512009d13bd69b044ea4fb556ff225070f19539f5993794aff266"
+      },
+      {
+        "path": "icons/game/geode-legendary.png",
+        "size": 4113,
+        "sha256": "f39a417169f5c4e3ebba9e135bcee39ca35bb49e540dad12361040358f0e4524"
+      },
+      {
+        "path": "icons/game/geode-mega.png",
+        "size": 4043,
+        "sha256": "1b986888aa5dedb4b9088ed4269375c658c9ffdbaa97283dd35ddb70dda37c8e"
+      },
+      {
+        "path": "icons/game/geode-rare.png",
+        "size": 3208,
+        "sha256": "f2177af1f2e7b3c292faece6030c4953a1469ac9d09ca656c6307aeb16fc80e2"
+      },
+      {
+        "path": "icons/game/geode-uncommon.png",
+        "size": 3318,
+        "sha256": "b2b31fd8cae31dd6d31143e7d9a18f1d22d94b834a943dcce879d16979ab715b"
+      },
+      {
+        "path": "icons/game/great-ball.png",
+        "size": 317,
+        "sha256": "7a4e84e7b071fa0b47a0c8ab1820c14b761ba556ee725e14cb1749ce5767a40e"
+      },
+      {
+        "path": "icons/game/honey.png",
+        "size": 280,
+        "sha256": "2c358c4e7b1698c6546b7d4b654ea0319dd3fa2f94c972a0044d2897cef18233"
+      },
+      {
+        "path": "icons/game/master-ball.png",
+        "size": 312,
+        "sha256": "58c2d6ca9c485d22db42b9ca007ee4b56e012b7b60df7ac3e6b37d744356be99"
+      },
+      {
+        "path": "icons/game/mega-stone.png",
+        "size": 732,
+        "sha256": "1a807129b0bacc010c6d79718297f96df848d8ea2872d6e4188301ee5ea1a6c0"
+      },
+      {
+        "path": "icons/game/mega/abomasite.png",
+        "size": 241,
+        "sha256": "ad3510ac3c3fe55d146187457ce3a8b5b0aa9d78802a41ecbfb8d2580b944c6b"
+      },
+      {
+        "path": "icons/game/mega/absolite.png",
+        "size": 234,
+        "sha256": "3d9c93737a5128b3e6f151b3963ea481d91bb80bfe26bbebc8c8f9900173f04e"
+      },
+      {
+        "path": "icons/game/mega/aerodactylite.png",
+        "size": 245,
+        "sha256": "dea6b0d8bfd072645183e43d7e72a5dc5a2b142b3ba0cf4641828586a1c73803"
+      },
+      {
+        "path": "icons/game/mega/aggronite.png",
+        "size": 235,
+        "sha256": "c22e00df900c80bfc71838971d6f89a5a5921eec4e4a59e5034e170779a45a1a"
+      },
+      {
+        "path": "icons/game/mega/alakazite.png",
+        "size": 236,
+        "sha256": "59305dc88bd7dd5b43c87aa1aa8d0caf23ca81459b5af1e5167c29c3db6b484c"
+      },
+      {
+        "path": "icons/game/mega/altarianite.png",
+        "size": 228,
+        "sha256": "9de79fd86c89fb2156d31fe564addbb9b89245947c361316521dc77347196975"
+      },
+      {
+        "path": "icons/game/mega/ampharosite.png",
+        "size": 250,
+        "sha256": "391afc086a8b99202395282e03e5582c206cb782025549de0bd27a3712075ff2"
+      },
+      {
+        "path": "icons/game/mega/audinite.png",
+        "size": 240,
+        "sha256": "6cf68e726bd6e057d7b19e209649de7ba7557fd56bff06485c3e33df6ebb9bb6"
+      },
+      {
+        "path": "icons/game/mega/banettite.png",
+        "size": 245,
+        "sha256": "8cbde5c6fa57b14caca8cda9490eb2f3b871e822e05180cc03b26cbaf27b7111"
+      },
+      {
+        "path": "icons/game/mega/beedrillite.png",
+        "size": 247,
+        "sha256": "6b248a9823b122a80617e911003438138ce009561440fdace6042f394a18c8f8"
+      },
+      {
+        "path": "icons/game/mega/blastoisinite.png",
+        "size": 243,
+        "sha256": "7193feb3b4deccab5bc75cacbc1c0cf5a1716f48f04218f6c001072b3850867e"
+      },
+      {
+        "path": "icons/game/mega/blazikenite.png",
+        "size": 238,
+        "sha256": "b49232b9a2023e4bf748e0acd87c006dc89cca7ab27ef2b42f8930e5fe5a84f4"
+      },
+      {
+        "path": "icons/game/mega/cameruptite.png",
+        "size": 247,
+        "sha256": "7539a1e9ac5adac95e4e94b1ac9b52e125829342776fa80f7eb4b5e4491f6034"
+      },
+      {
+        "path": "icons/game/mega/charizardite-x.png",
+        "size": 240,
+        "sha256": "e08783738cdddb730b408c6c4605db957eae47dcd22a79dc023af6e7a43f10f2"
+      },
+      {
+        "path": "icons/game/mega/charizardite-y.png",
+        "size": 243,
+        "sha256": "fabc8eda695ab707b8d0713f51ed14ec279a66787ae01791295ff8b9e5d6bbea"
+      },
+      {
+        "path": "icons/game/mega/galladite.png",
+        "size": 246,
+        "sha256": "05f3bb725c3e8a89144a3de844187a7b380418dc53fba3d9cbb75789cd1c50cf"
+      },
+      {
+        "path": "icons/game/mega/garchompite.png",
+        "size": 244,
+        "sha256": "4e8998f468e30ea8fe09b2cd8e2f52379dc4b45e4170c6187b06bbd62a6d1a7d"
+      },
+      {
+        "path": "icons/game/mega/gardevoirite.png",
+        "size": 249,
+        "sha256": "4c7ed96c486b54398c057d2e469651864d6bfcc44166a3ed42bc1b66558a9276"
+      },
+      {
+        "path": "icons/game/mega/gengarite.png",
+        "size": 235,
+        "sha256": "42e7f3e3e7da6d7c432fd39c43f04f4b1f52b8cae55b92eb871cf0c6d7c33375"
+      },
+      {
+        "path": "icons/game/mega/glalitite.png",
+        "size": 247,
+        "sha256": "b976f3550362209131a3e2c9f16d6290bfa596dc6db7930a2bda794b67ee25f3"
+      },
+      {
+        "path": "icons/game/mega/gyaradosite.png",
+        "size": 252,
+        "sha256": "aeae364c7abfa5b69318d6af03a21259a987c646be67e79573598e5727ac4632"
+      },
+      {
+        "path": "icons/game/mega/heracronite.png",
+        "size": 246,
+        "sha256": "3e348d7e55f87509d7b4567a36f2fce6a0c244e45308df2a1e4de6f32329f816"
+      },
+      {
+        "path": "icons/game/mega/houndoominite.png",
+        "size": 247,
+        "sha256": "6dbe788020adc5d87f1b6c81c705286506fa4cbccd6afd9bc7a260145d07741c"
+      },
+      {
+        "path": "icons/game/mega/kangaskhanite.png",
+        "size": 238,
+        "sha256": "cca6e7ca55e725cebcfd0cbbf0c40ebc7551a086f603e1e77742c410f0ddcb01"
+      },
+      {
+        "path": "icons/game/mega/lopunnite.png",
+        "size": 243,
+        "sha256": "ce799bed88dfa29cb4d1d8ff1a3b220201aecef400f2c7c2983ab866842e51f3"
+      },
+      {
+        "path": "icons/game/mega/lucarionite.png",
+        "size": 246,
+        "sha256": "cc0a051033e8175a03ab7e406c08ae2dafbceeb8083415b03fd0d6358742188c"
+      },
+      {
+        "path": "icons/game/mega/manectite.png",
+        "size": 245,
+        "sha256": "b9aef3956bef395231ecb46b53058241279058558f8f61e70629bbd7e22b754c"
+      },
+      {
+        "path": "icons/game/mega/mawilite.png",
+        "size": 241,
+        "sha256": "011d9d78dafac593e821f73c8b928978a57269fd84477cadec3d459e950c517c"
+      },
+      {
+        "path": "icons/game/mega/medichamite.png",
+        "size": 247,
+        "sha256": "a6d889e8e03e75b674bab5e35b1607d87c87499f1e44157d97f1807723bf24b7"
+      },
+      {
+        "path": "icons/game/mega/metagrossite.png",
+        "size": 242,
+        "sha256": "a519fdd231734434ce1eb293f38dc440c93acf043f572540d9a98c5d00e46f57"
+      },
+      {
+        "path": "icons/game/mega/pidgeotite.png",
+        "size": 242,
+        "sha256": "c22e62c1058fb5779db7f451af79541cc25c57a5e6344295028a197f81cd566e"
+      },
+      {
+        "path": "icons/game/mega/pinsirite.png",
+        "size": 246,
+        "sha256": "445d2be686d932a3d098fb338f889254314f3ee90b890e1bbe11536663819c74"
+      },
+      {
+        "path": "icons/game/mega/sablenite.png",
+        "size": 251,
+        "sha256": "edd0b3b2bc96436d50c18c2fae4896d9bc7f0961080fa4c8e6c9f7663aec2c3e"
+      },
+      {
+        "path": "icons/game/mega/salamencite.png",
+        "size": 250,
+        "sha256": "f8990c3e13fff0423cde2e4b7f3bb195e35edc1a3346a5d46e11bf5caab51d62"
+      },
+      {
+        "path": "icons/game/mega/sceptilite.png",
+        "size": 252,
+        "sha256": "f82983c16eef7cdd5911fa5d285bc77e7805a5b4daae320c0fe8aeb4f3c9c5cc"
+      },
+      {
+        "path": "icons/game/mega/scizorite.png",
+        "size": 245,
+        "sha256": "dd1e727e192f3b531bdf0fdd860ff9fe30864f3a25fb7197580ee04a3b2f3dc9"
+      },
+      {
+        "path": "icons/game/mega/sharpedonite.png",
+        "size": 243,
+        "sha256": "f1b42f2cae00d18816789d20389184d21a7d08f861f73795c8e8ef55ba8e6705"
+      },
+      {
+        "path": "icons/game/mega/slowbronite.png",
+        "size": 242,
+        "sha256": "3260c122121a4ec3f0369e49ae8d9c7693ab7722aac44847f8ab7ad8a80b8bb9"
+      },
+      {
+        "path": "icons/game/mega/steelixite.png",
+        "size": 245,
+        "sha256": "e06fb8dadc9d4e192de9eea8919f69112838c29fb6bc0dca92283ab8312bea71"
+      },
+      {
+        "path": "icons/game/mega/swampertite.png",
+        "size": 248,
+        "sha256": "1ae280ae8576befd6b7708d5937f2d50a759fbb073cea4a4b34524d3147ce441"
+      },
+      {
+        "path": "icons/game/mega/tyranitarite.png",
+        "size": 246,
+        "sha256": "d01509391fccdde1db8e910a2a6d3b29a313df0fe6e99338234e9f191748e611"
+      },
+      {
+        "path": "icons/game/mega/venusaurite.png",
+        "size": 251,
+        "sha256": "a58a15589af1f8067473a9e1721e1c7390a970a5edce1914e8c6503d3fd60f1e"
+      },
+      {
+        "path": "icons/game/mystery-egg.png",
+        "size": 252,
+        "sha256": "5097934399ede0a0f98605d002798770510155344f4fd719937fedca27a04f38"
+      },
+      {
+        "path": "icons/game/padlock.svg",
+        "size": 5615,
+        "sha256": "6ce8f75e5b2335b4f34d3dd27d7e69e434404ec25b28c8e501cd7ce1b6990b1d"
+      },
+      {
+        "path": "icons/game/poke-ball.png",
+        "size": 258,
+        "sha256": "0c8b33402bf845b69e93b750cce37c509a1de4c00a9e6b8924f945bb9593111e"
+      },
+      {
+        "path": "icons/game/raid-daily.svg",
+        "size": 761,
+        "sha256": "d56f3f2bc7eecac78a0dda7da6c864d5f8947161139c2ea7efc21fc0a0e10000"
+      },
+      {
+        "path": "icons/game/rank-disc.png",
+        "size": 1160,
+        "sha256": "f0b41bb2d12abf503fe22b87d487cb5dc499994b3b365a4b70809ca17d23e7ac"
+      },
+      {
+        "path": "icons/game/rare-candy.png",
+        "size": 300,
+        "sha256": "d50db5505693fe4ba9584c07b1cea95dc11456694f3643a6e10c92b04ca324bb"
+      },
+      {
+        "path": "icons/game/rare-candy.svg",
+        "size": 648,
+        "sha256": "c180f27bb1174a68677789c6cca6d0fb23b2f2b70b8948034dd3debc49191ad3"
+      },
+      {
+        "path": "icons/game/razz-berry.png",
+        "size": 325,
+        "sha256": "0d3250fdd7c00eee60eba967b582c571e550ea0aea23362410424b85fd8ce49f"
+      },
+      {
+        "path": "icons/game/shiny-ball.svg",
+        "size": 1631,
+        "sha256": "859c898acddbe5ae6f6eed1e29efed58d5643a7f1170cd0e9328102470cb164b"
+      },
+      {
+        "path": "icons/game/shiny-charm.png",
+        "size": 270,
+        "sha256": "536bbe5cd149ae71d4f2c8a1ea4cd3664703b954d8a52f446a45ea750f11a756"
+      },
+      {
+        "path": "icons/game/sparkle.svg",
+        "size": 1029,
+        "sha256": "2e3cafa815c69dcfd4f95309637b3b21d4c9e21e0e8f80260b52dd59faffb2c4"
+      },
+      {
+        "path": "icons/game/tallgrass-icon.png",
+        "size": 598,
+        "sha256": "7ab7ec2337cf1960d6eae2fce3fa803937023f04761da6261f7501dd212cb3b8"
+      },
+      {
+        "path": "icons/game/town-map.png",
+        "size": 746,
+        "sha256": "8978ff2f95be57cb6b5d115df95b05225a6561597f3ca3686b02b2ef8f69f604"
+      },
+      {
+        "path": "icons/game/ultra-ball.png",
+        "size": 312,
+        "sha256": "91888a9889a3d49e65f2361a32ce0ae6d848a0bf9bc4e295e110b02c63d42c84"
+      },
+      {
+        "path": "icons/game/weather-rain.svg",
+        "size": 602,
+        "sha256": "d306468769c4fa4c5d8d366d7ea0e4e329d32a8b2e796d0de7c747278a42a591"
+      },
+      {
+        "path": "icons/icon128.png",
+        "size": 596734,
+        "sha256": "37d445af07b286238e78bbb2408b838e1b4e702a80fa491a7cae252d8ee82080"
+      },
+      {
+        "path": "icons/logo.png",
+        "size": 596734,
+        "sha256": "37d445af07b286238e78bbb2408b838e1b4e702a80fa491a7cae252d8ee82080"
+      },
+      {
+        "path": "income.js",
+        "size": 9420,
+        "sha256": "84308cf6ea8a1aa48660e61520f066a3488b0ec6e0954d7e42e8dfb438f2d7b0"
+      },
+      {
+        "path": "item-farmer.js",
+        "size": 44066,
+        "sha256": "518a54c6090419c122e6e3296166f96f196e334436d4c4b1f91da565aa49f4db"
+      },
+      {
+        "path": "items-data.js",
+        "size": 121360,
+        "sha256": "0d8597e0a43df4003aca603305acc5395712d37d5e46b5cdb2e73bb9dc197b77"
+      },
+      {
+        "path": "keep-dup.js",
+        "size": 72823,
+        "sha256": "413be230e73d0368e60c96d65d5b3419cc659d205a24b9aea02967fcd62c07e2"
+      },
+      {
+        "path": "logger.js",
+        "size": 7462,
+        "sha256": "fe1abc10002552f851c0e7c338faaf84976fcb3a5242c0c92b53200c36204e85"
+      },
+      {
+        "path": "manifest.json",
+        "size": 11777,
+        "sha256": "28608ea6ad9c837b7b2d43a5aa21b1c85ddd41ef4e7e409eb2e976b9d67d87b1"
+      },
+      {
+        "path": "map-cycle.js",
+        "size": 47035,
+        "sha256": "17a6d4aab67dd5bf9a6d0ad6ebf694e7a27a0893d9565f25e38371c766edad6d"
+      },
+      {
+        "path": "mega-boss-place.js",
+        "size": 2592,
+        "sha256": "755149f42f8bbc358abdfe6cf05993704d9458e4e7e4f0d9db95835babf6071f"
+      },
+      {
+        "path": "mega-conditions.js",
+        "size": 13096,
+        "sha256": "e4750498ee85ad13401cfb45e7582a887b441a5d0907d02596c2a3a70cea8b64"
+      },
+      {
+        "path": "mega-data.js",
+        "size": 23130,
+        "sha256": "84b93a9a23a12ce7426f39bee8eae047279bafa4e1b9463ac122ed20b385ef10"
+      },
+      {
+        "path": "mega-farmer.js",
+        "size": 15794,
+        "sha256": "1c6b1e99b33f2c12dbb78fbbb638420afc9c5f5b280695e0dde2f60a1e2d23e8"
+      },
+      {
+        "path": "mega-remaining.js",
+        "size": 13656,
+        "sha256": "9496728d9f9a108283aa053ac4730af3f37f47d5be72b3df6d9d3404c4c5e888"
+      },
+      {
+        "path": "mobile-adapt.js",
+        "size": 3822,
+        "sha256": "89c3ba65d2a25add3d612e485aff217cdea6e9b3f3d6c821327d1cd1b5a332c6"
+      },
+      {
+        "path": "mobile-early.js",
+        "size": 1825,
+        "sha256": "fa1629601f3e5d09e10dc56200254c2aedc200179a8d4bfd45f9f974cdc68e7a"
+      },
+      {
+        "path": "move-ban.js",
+        "size": 20006,
+        "sha256": "0e8dae8964b9f4f3317e9bfc4af58d021826db538106d999d8411a7813331161"
+      },
+      {
+        "path": "nursery-sq/float-ui.js",
+        "size": 130161,
+        "sha256": "4528be94883b3b0e766effb87036bc0ca3268a8a44b4f797ab0b7b872f57b393"
+      },
+      {
+        "path": "nursery-sq/nursery-data.js",
+        "size": 66031,
+        "sha256": "5e7a2c9cf630ff3305c4440c3d85c1f0748578e1c8615f5eec156ae159494bc9"
+      },
+      {
+        "path": "nursery-sq/pen-core.js",
+        "size": 77523,
+        "sha256": "146eeafae61a3c9a1365b963ab523a56da1ef9db8f357b7d0e4dacb23be1ee3d"
+      },
+      {
+        "path": "nursery-sq/sq-auto.js",
+        "size": 122643,
+        "sha256": "4a91950878bdac44a2e6e700f43545e670587368449ceca5bc7fb8e9679cd101"
+      },
+      {
+        "path": "nursery-sq/sq-bridge.js",
+        "size": 29035,
+        "sha256": "b4884fd9498bddb95cda3f9a7a118f64d9ff5997a56695c2b1f9a59d67cfbb07"
+      },
+      {
+        "path": "nursery-sq/sq-dom.js",
+        "size": 61528,
+        "sha256": "a88792b40011f3ab61a3a874419002cff4776211e6bec76478730e42a9ad2dc8"
+      },
+      {
+        "path": "nursery-sq/sq-save.js",
+        "size": 37591,
+        "sha256": "949cff328a704f8845ff139c672761d7d516393ad8f4bac79398ac7c3488749d"
+      },
+      {
+        "path": "orb.js",
+        "size": 142722,
+        "sha256": "6b943bfb42f8b9dfe27b87f074a65002e0d5b38b435498a7d3b5f7d3aa409d0a"
+      },
+      {
+        "path": "page-hook.js",
+        "size": 28581,
+        "sha256": "3da432debce30e5b263dc50d0e34ce1be087463c668261165f9e5c44ba67327a"
+      },
+      {
+        "path": "popup.css",
+        "size": 452864,
+        "sha256": "1b5bcad0f5e67d03ec7dcd20f7a34f3168fce86f3424939aca339a802ea452d0"
+      },
+      {
+        "path": "popup.html",
+        "size": 48258,
+        "sha256": "3c5d0fff297fb707a271b98b791e13c4d4ed2afde76be713c3ccdb0742f0f836"
+      },
+      {
+        "path": "popup.js",
+        "size": 844042,
+        "sha256": "01a81437ef66a3cb9a2270114386ac71e44ed8b774214dc807e7b1e9c3568efd"
+      },
+      {
+        "path": "probe.js",
+        "size": 7992,
+        "sha256": "a0860fc1f1a8fb8eabced46b2b74c6e17fd0911a766ec9008e2cf2af5c5bfadc"
+      },
+      {
+        "path": "raid-predict.js",
+        "size": 15991,
+        "sha256": "75319e0d36c18ccf3df02d1e4d52cbe47cf3dc27fc98b09f1125bdbad7d6bceb"
+      },
+      {
+        "path": "ranks.js",
+        "size": 22999,
+        "sha256": "b5afbf4b7a8fe0b32f3387c3b4f0282739b3ff37b795aace3e38f16f752cb945"
+      },
+      {
+        "path": "safety-guard.js",
+        "size": 5948,
+        "sha256": "9021335ad66a662b6b8da9425e45b2b705844adb1b73d03855f6617d4f53dc14"
+      },
+      {
+        "path": "save-store.js",
+        "size": 3819,
+        "sha256": "4b9f3a16de9cb4509a286adbd943416c00f363f1c2ea6b19364bee72c226327b"
+      },
+      {
+        "path": "shiny-guard.js",
+        "size": 47259,
+        "sha256": "6b2a50d918b36301351fa871bc36513a91c01a4cedba357883e83f46c2c21d09"
+      },
+      {
+        "path": "side-dock.js",
+        "size": 12256,
+        "sha256": "772af18c0927a902a8f1d5d8d6d640af93f12d70f25c3c89af83180b1ef7957b"
+      },
+      {
+        "path": "sleep-hud.js",
+        "size": 5394,
+        "sha256": "f5a416a3e8ca7eb720f95ff0fc949850900f10bf8037af362f58435a80b27672"
+      },
+      {
+        "path": "sleep-shark.png",
+        "size": 232716,
+        "sha256": "994e56392e8a9a61e51ed3db95e47aaa11f887c388edbb1f0d6c3b55fe441c77"
+      },
+      {
+        "path": "sleep.html",
+        "size": 904,
+        "sha256": "3efefc24902e8b3217c2a1e18e554e034f1fccffeb1e2905368e88ea9de70c66"
+      },
+      {
+        "path": "social-bridge.js",
+        "size": 4640,
+        "sha256": "7b54369ec91e93321d130e11de55a45e63d55360223f6d49f435e2d2211df4f8"
+      },
+      {
+        "path": "stab-live.js",
+        "size": 34609,
+        "sha256": "e8d55b13ee8071905dad888e5502128258e72a724f2fd7584f6f5023b571fcbe"
+      },
+      {
+        "path": "stab.js",
+        "size": 319430,
+        "sha256": "5b16cc3216b365c08a45d49fa46be092f617c06075f8607cb9eeac1d15773992"
+      },
+      {
+        "path": "taste-preview.css",
+        "size": 2365,
+        "sha256": "55d57e03178b80af630b46b0df24c8e56fd272b00d49300e793099d09081a094"
+      },
+      {
+        "path": "taste-preview.js",
+        "size": 23409,
+        "sha256": "ab7b0eb90283ab5ad35c2a76048abcb63bd736fb4cc231fe346417a2875f1507"
+      },
+      {
+        "path": "theme.js",
+        "size": 10407,
+        "sha256": "194af8597a0ee16da5421f6db4c08607953c3d0872327991214df569d3c18061"
+      },
+      {
+        "path": "tierlist-sync.js",
+        "size": 4889,
+        "sha256": "32be18f57605a03f483576557c7b303c3d535c35285b424bb605f7e1a6d942f2"
+      },
+      {
+        "path": "trade-view.css",
+        "size": 3578,
+        "sha256": "40e1abaf4d7a84a49c9634bd36b15e0e9cb1214575bf2869dad84fd1b5c4f661"
+      },
+      {
+        "path": "trade-view.js",
+        "size": 8243,
+        "sha256": "06649497efb0620c6bf4bcc9f85c178a83eb6f9b2c4051ee326b9b899d74e107"
+      },
+      {
+        "path": "train-cycle.js",
+        "size": 143829,
+        "sha256": "962dcfdcbebce6243ba1e49d3514cc339f3a16a95afc07a698c669cc1e1b40f9"
+      },
+      {
+        "path": "ug-preview.js",
+        "size": 15673,
+        "sha256": "27d99c267108e6667f08f1f2cf14684b53e583cbf4314ca0d75095478c1af986"
+      },
+      {
+        "path": "under-sim/engine.html",
+        "size": 162,
+        "sha256": "54b0d7b2e103f4653aedca33f8d85ba7ae5716c714d9a115b6ecc8646515bc60"
+      },
+      {
+        "path": "under-sim/engine.js",
+        "size": 23142,
+        "sha256": "ec89f4d20c22c5fd3216a41d36d1bc2e5eb758c5aa9e685e70064dbb856c922e"
+      },
+      {
+        "path": "under-sim/raidlab/battle.js",
+        "size": 9695,
+        "sha256": "582fce87a34e1642d251732c986059e510d561ca070ce3885d85441c45a3c5e7"
+      },
+      {
+        "path": "under-sim/raidlab/engine.js",
+        "size": 12787,
+        "sha256": "2e8f15ff8e1295877d2ac11cbd1771981fc3ea2468eb9e136f996f7acf19e2c5"
+      },
+      {
+        "path": "under-sim/raidlab/roster.js",
+        "size": 14731,
+        "sha256": "7daa74f8ce598ff4c52e117a5e8c94184fe617e63dafa50cf209a225f000f5b2"
+      },
+      {
+        "path": "under-sim/raidlab/runtime.js",
+        "size": 13197,
+        "sha256": "61ac15027e2e82b664165dc6f7b81afb4bc74f12e78aa9ffa14576933dc7f567"
+      },
+      {
+        "path": "under-sim/raidlab/snapshot.js",
+        "size": 2323,
+        "sha256": "0119de896ffeb38526981c8db6a3dbf5330ac02e84b0d42c5ecd17c8ba232386"
+      },
+      {
+        "path": "underground-bridge.js",
+        "size": 34001,
+        "sha256": "7bb0eb8430cd3b01a0be1a2fc561d3295c1385522a72fafd818a3177966021a3"
+      },
+      {
+        "path": "underground-data.js",
+        "size": 75398,
+        "sha256": "9ca17e9e97b6c555d3f0d5f9f110e645b1a68eaa24d15ea702bfef5d85c156c4"
+      },
+      {
+        "path": "underground-forecast.js",
+        "size": 30307,
+        "sha256": "3c1a1cdf8293183e359a27380f9ea49658d8e38388adde148a2b603a2dd835c3"
+      },
+      {
+        "path": "underground-ui.js",
+        "size": 35871,
+        "sha256": "72a13a7629642c0db9334d2d67cc84d66a4378c692065f5fce889ec5af8a5718"
+      },
+      {
+        "path": "warehouse-native.js",
+        "size": 95293,
+        "sha256": "6419aabfd5d98b02eded63203eb54327e0c35716988e455def4faf5c2bf14db8"
+      },
+      {
+        "path": "warehouse-quick.css",
+        "size": 713,
+        "sha256": "2b7c7d729facd90a3d9075f9d9878eab3075a1818fa73f98108cd43623b5e023"
+      },
+      {
+        "path": "warehouse-quick.js",
+        "size": 6142,
+        "sha256": "dfc60c4bf1e796f5edf65db16f94fb968a8881cf583fbd12ad007b36cbfb63e3"
+      },
+      {
+        "path": "weather-forecast.js",
+        "size": 16305,
+        "sha256": "b38820560bcdfecc4d97dd1f5c6aacff6804d9d82d409c4ae2eaea9588b5a1ee"
+      },
+      {
+        "path": "weather-full.js",
+        "size": 11759,
+        "sha256": "caa6f7e924ed0740254ba554b92d5bc39ed8b7814c911c0c2df31d1504acbe5a"
+      }
+    ],
+    "remove": []
+  },
+  "signature": {
+    "alg": "ECDSA-P256-SHA256",
+    "value": "eWbl38mcpFaiKOJAeioC0q9mi17RQ6nFwpKhA1oD2FZ0gUlmNM2u6XaqLKuxtbZDfMfs3ZvfMSao+yI3sAO1eg=="
+  }
+}
