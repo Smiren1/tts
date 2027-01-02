@@ -1,7 +1,7 @@
 {
-  "version": "1.9.78",
-  "extensionVersion": "1.9.78",
-  "summary": "v1.9.78 已发布：地下刷新主题理论概率（只读），显示概率与成本，不自动刷新；手机或商店安装请下载 ZIP。",
+  "version": "1.9.106",
+  "extensionVersion": "1.9.106",
+  "summary": "v1.9.106 已发布：适配游戏 v0.6.422，修复好友借用、V 阶形态加成、彩粉蝶提示与界面兼容；手机或商店安装请下载 ZIP。",
   "script": "tengtengshe.user.js",
-  "extensionUpdate": "tengtengshe-v1.9.78-update.json"
+  "extensionUpdate": "tengtengshe-v1.9.106-update.json"
 }
