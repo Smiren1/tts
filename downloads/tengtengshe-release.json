@@ -1,7 +1,7 @@
 {
-  "version": "1.9.109",
-  "extensionVersion": "1.9.109",
-  "summary": "v1.9.109 已发布：自动练级补人优先保留队伍中仍可练级的成员，避免因仓库候选排序反复换人；手机或商店安装请下载 ZIP。",
+  "version": "1.9.129",
+  "extensionVersion": "1.9.129",
+  "summary": "v1.9.129 已发布：修复地下洞窟四通道时间轴的主题、在途/待领状态与待领数量显示，支持更长时间范围并显示返程/剩余时长；手机或商店安装请下载 ZIP。",
   "script": "tengtengshe.user.js",
-  "extensionUpdate": "tengtengshe-v1.9.109-update.json"
+  "extensionUpdate": "tengtengshe-v1.9.129-update.json"
 }
